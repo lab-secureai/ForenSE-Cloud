@@ -1,0 +1,1001 @@
+qid,op,k,expr,terms,ground_truth_size,truth_eval_ms
+0,AND,2,helps AND harder,helps|harder,232,0.7370880002781632
+1,OR,2,sensitive OR reacted,sensitive|reacted,2615,0.31435600021723076
+2,AND,2,speaks AND tragedy,speaks|tragedy,11,0.17383500016876496
+3,AND,2,hikes AND sid,hikes|sid,2,0.17637899964029202
+4,AND,2,aren't AND keith,aren't|keith,187,2.355973000248923
+5,OR,2,randall OR anson,randall|anson,2233,0.2225440002803225
+6,AND,2,energy1 AND heating,energy1|heating,3,0.29804999985572067
+7,NESTED,4,(piper AND scared) OR (prominent DIFF brew),piper|scared|prominent|brew,939,0.4398789997139829
+8,NESTED,4,(gateway AND fernley) OR (attach DIFF bmw),gateway|fernley|attach|bmw,2766,1.566020000154822
+9,DIFF,2,conference DIFF kurth,conference|kurth,27996,12.390187999699265
+10,NESTED,4,(wire AND nox) OR (unsolicited DIFF eakins),wire|nox|unsolicited|eakins,630,0.5866789997526212
+11,DIFF,2,dennis DIFF kindly,dennis|kindly,5538,2.405189999990398
+12,NESTED,4,(disclosures AND negative) OR (billings DIFF lomax),disclosures|negative|billings|lomax,927,13.910408999890933
+13,DIFF,2,quarter DIFF erratic,quarter|erratic,7815,3.1458739999834506
+14,AND,2,platform AND airline,platform|airline,120,1.9139089999953285
+15,DIFF,2,smith DIFF elisabeth,smith|elisabeth,32520,16.162187999725575
+16,AND,2,affiliated AND votes,affiliated|votes,63,0.7174200000008568
+17,NESTED,4,(bull AND offense) OR (jdasovic DIFF suez),bull|offense|jdasovic|suez,2710,1.4668229996459559
+18,DIFF,2,february DIFF entangled,february|entangled,17764,6.450829000186786
+19,DIFF,2,title DIFF huntersystems,title|huntersystems,6426,2.5773699999263044
+20,AND,2,challenged AND presence,challenged|presence,94,0.726686000234622
+21,OR,2,installed OR senatorial,installed|senatorial,2753,0.52724599981957
+22,NESTED,4,(installation AND ministers) OR (oversight DIFF knightstep),installation|ministers|oversight|knightstep,2276,1.4250409999476688
+23,DIFF,2,provider DIFF owes,provider|owes,5179,2.50203399991733
+24,OR,2,layout OR schneider,layout|schneider,2625,0.5286340001475764
+25,DIFF,2,attention DIFF skeptics,attention|skeptics,10843,4.230805999668519
+26,AND,2,warm AND roberto,warm|roberto,1,0.5413769999904616
+27,DIFF,2,called DIFF tlokey,called|tlokey,17621,6.739708999702998
+28,NESTED,4,(qualify AND boom) OR (solid DIFF buckhalter),qualify|boom|solid|buckhalter,2794,1.2459499998840329
+29,OR,2,pursuing OR nalluri,pursuing|nalluri,2144,0.42340900017734384
+30,DIFF,2,hesitate DIFF vsnl,hesitate|vsnl,6025,2.655298999798106
+31,NESTED,4,(premature AND wonders) OR (lopez DIFF ccc),premature|wonders|lopez|ccc,1394,0.6902469999658933
+32,OR,2,exact OR terrified,exact|terrified,2986,0.5595709999397513
+33,NESTED,4,(ends AND elizabeth) OR (successes DIFF searches),ends|elizabeth|successes|searches,717,4.013217999727203
+34,OR,2,edits OR markus,edits|markus,1226,0.3104200000052515
+35,NESTED,4,(magnitude AND attorney) OR (suspend DIFF milt),magnitude|attorney|suspend|milt,1530,2.6614130001689773
+36,NESTED,4,(revert AND arrival) OR (dismissed DIFF paula),revert|arrival|dismissed|paula,984,1.792499999737629
+37,AND,2,ramirez AND racicot,ramirez|racicot,7,0.5858219997207925
+38,DIFF,2,rod DIFF lenard,rod|lenard,5841,2.7304679997541825
+39,DIFF,2,meet DIFF arbitrarily,meet|arbitrarily,26356,16.02779199993165
+40,NESTED,4,(hardy AND logical) OR (cash DIFF margin-bottom),hardy|logical|cash|margin-bottom,16780,13.172507000035694
+41,DIFF,2,download DIFF shulklapper,download|shulklapper,8960,3.4920250000141095
+42,OR,2,accuracy OR grasshopper,accuracy|grasshopper,2883,0.5353440001272247
+43,OR,2,riley OR prong,riley|prong,1092,0.23230300030263606
+44,NESTED,4,(conduct AND amounts) OR (soul DIFF pgsenergy),conduct|amounts|soul|pgsenergy,913,4.212638000353763
+45,DIFF,2,london DIFF kerri,london|kerri,16507,8.494482000060088
+46,OR,2,bilas OR kodiak,bilas|kodiak,634,0.2015589998336509
+47,AND,2,travis AND snyder,travis|snyder,81,0.7481919997189834
+48,OR,2,confident OR feline,confident|feline,3081,0.5639230002998374
+49,NESTED,4,(starters AND coair) OR (we'd DIFF hesco),starters|coair|we'd|hesco,2681,1.0506700000405544
+50,NESTED,4,(dead AND thomson) OR (dhunter DIFF dscholl),dead|thomson|dhunter|dscholl,776,0.7741449999230099
+51,OR,2,shah OR ibj,shah|ibj,879,0.2443610001137131
+52,NESTED,4,(sponsoring AND eager) OR (wagner DIFF gardin),sponsoring|eager|wagner|gardin,1306,0.9350299997095135
+53,NESTED,4,(traditional AND arrived) OR (expanding DIFF shed),traditional|arrived|expanding|shed,2213,2.565844999935507
+54,DIFF,2,well DIFF lamoss,well|lamoss,56294,21.62685799976316
+55,OR,2,editors OR preconfirmed,editors|preconfirmed,1162,0.3914869998880022
+56,AND,2,grow AND develop,grow|develop,774,6.314147000011872
+57,OR,2,darron OR lawner,darron|lawner,5956,2.5740990004123887
+58,DIFF,2,discuss DIFF reining,discuss|reining,34372,25.65364200017939
+59,OR,2,bpa OR corroborate,bpa|corroborate,1939,0.6680729998151946
+60,NESTED,4,(template AND suarez) OR (chuck DIFF npa),template|suarez|chuck|npa,3002,2.250091999940196
+61,NESTED,4,(residents AND prohibit) OR (trucks DIFF webi),residents|prohibit|trucks|webi,713,1.1010830003215233
+62,OR,2,ran OR holden,ran|holden,4167,0.8293379996757722
+63,NESTED,4,(maps AND canyon) OR (driver DIFF a06),maps|canyon|driver|a06,1390,0.9252069999092782
+64,AND,2,digest AND pressure,digest|pressure,194,2.7082139999947685
+65,AND,2,transacting AND hole,transacting|hole,5,0.5472849998113816
+66,AND,2,assure AND birthday,assure|birthday,11,1.9845040001200687
+67,OR,2,spaces OR dunlap,spaces|dunlap,1111,0.26619999971444486
+68,OR,2,exploring OR hay,exploring|hay,1604,0.3799070000241045
+69,DIFF,2,contained DIFF tandem,contained|tandem,9611,3.8905110000087006
+70,AND,2,somehow AND riverside,somehow|riverside,9,0.3514740001264727
+71,AND,2,panel AND embassy,panel|embassy,28,1.0273640000377782
+72,OR,2,upset OR debuted,upset|debuted,1427,0.3127250001853099
+73,NESTED,4,(handheld AND roman) OR (involuntary DIFF expectation),handheld|roman|involuntary|expectation,546,0.8766990004005493
+74,OR,2,clynes OR letters,clynes|letters,6213,1.6232220000347297
+75,NESTED,4,(marks AND jacobs) OR (floating DIFF dgarber),marks|jacobs|floating|dgarber,1876,0.9075259999917762
+76,NESTED,4,(formerly AND subsequent) OR (blocks DIFF respectable),formerly|subsequent|blocks|respectable,1893,1.5934889997879509
+77,AND,2,weakness AND djia,weakness|djia,121,0.30358399999386165
+78,AND,2,cayman AND satisfied,cayman|satisfied,17,0.6986520002101315
+79,AND,2,resolved AND barnard,resolved|barnard,15,1.0130420000677987
+80,NESTED,4,(repairs AND rudolph) OR (happening DIFF extending),repairs|rudolph|happening|extending,2691,1.2693849998868245
+81,AND,2,borrowed AND dietrich,borrowed|dietrich,1,0.9154429999398417
+82,AND,2,proposition AND air,proposition|air,114,3.2605629999125085
+83,OR,2,transparency OR lexi,transparency|lexi,1889,0.5086660003144061
+84,OR,2,sir OR fuelling,sir|fuelling,1002,0.4687709997597267
+85,AND,2,surprisingly AND fwd,surprisingly|fwd,17,2.601793999929214
+86,NESTED,4,(noel AND combustion) OR (sandeep DIFF ground-breaking),noel|combustion|sandeep|ground-breaking,1008,0.5476359997373947
+87,DIFF,2,late DIFF explores,late|explores,15407,5.539848000353231
+88,DIFF,2,show DIFF alarmed,show|alarmed,16498,6.361063999975158
+89,NESTED,4,(desire AND remedy) OR (laptop DIFF valentines),desire|remedy|laptop|valentines,1314,1.2227160000293225
+90,AND,2,sound AND monika,sound|monika,7,2.7369899999030167
+91,AND,2,felt AND timelines,felt|timelines,17,1.1038509996978974
+92,OR,2,sched_type OR mccracken,sched_type|mccracken,1268,0.2845150002031005
+93,OR,2,angle OR agressive,angle|agressive,646,0.16064900000856142
+94,AND,2,blind AND excluding,blind|excluding,32,0.44911800023328396
+95,DIFF,2,become DIFF ignacio,become|ignacio,14458,4.745121999803814
+96,NESTED,4,(explicitly AND kori) OR (cary DIFF nintendo),explicitly|kori|cary|nintendo,763,0.49239500003750436
+97,DIFF,2,copying DIFF guillermo,copying|guillermo,6737,2.8551440000228467
+98,OR,2,reception OR navigate,reception|navigate,2520,0.5656560001625621
+99,AND,2,munoz AND rosalinda,munoz|rosalinda,22,0.26382699979876634
+100,OR,2,bunch OR brodeur,bunch|brodeur,2082,0.4102889997739112
+101,OR,2,observed OR real-estate,observed|real-estate,855,0.19127099994875607
+102,OR,2,cleaned OR stentofon,cleaned|stentofon,824,0.18460100000083912
+103,DIFF,2,fall DIFF shipboard,fall|shipboard,8882,4.623068000000785
+104,DIFF,2,replace DIFF criticized,replace|criticized,5039,2.5510880000183533
+105,AND,2,slots AND canyon,slots|canyon,0,0.22848100024930318
+106,DIFF,2,services DIFF efficient,services|efficient,40756,23.531468999863137
+107,DIFF,2,basic DIFF hiemstra,basic|hiemstra,5805,2.818732000378077
+108,DIFF,2,probably DIFF greenbriar,probably|greenbriar,21030,14.36809999995603
+109,NESTED,4,(steve's AND start) OR (models DIFF placement),steve's|start|models|placement,3223,13.622086999930616
+110,OR,2,minds OR interface,minds|interface,2813,0.6720940000377595
+111,DIFF,2,feb DIFF elsevier,feb|elsevier,7853,2.35491799958254
+112,OR,2,bolton OR peterthompson,bolton|peterthompson,1774,0.4024919999210397
+113,AND,2,cfo AND idaho,cfo|idaho,33,0.5670000000463915
+114,AND,2,shocked AND glass,shocked|glass,48,0.3064569996240607
+115,OR,2,savage OR nyiso_tie,savage|nyiso_tie,976,0.18224400037070154
+116,AND,2,walking AND explicit,walking|explicit,10,0.40865299979486736
+117,NESTED,4,(escalante AND interviews) OR (longhorn DIFF bore),escalante|interviews|longhorn|bore,551,0.9020160000545729
+118,OR,2,seventh OR piperrudnick,seventh|piperrudnick,959,0.2216389998466184
+119,NESTED,4,(maria AND mcmahon) OR (fate DIFF interfering),maria|mcmahon|fate|interfering,777,1.645109000037337
+120,NESTED,4,(alleges AND discounted) OR (colleen DIFF unparalleled),alleges|discounted|colleen|unparalleled,1980,1.081294999949023
+121,AND,2,denton AND south,denton|south,61,4.376908999802254
+122,NESTED,4,(creek AND classes) OR (meta DIFF hash),creek|classes|meta|hash,683,1.3946929998382984
+123,DIFF,2,standard DIFF unconditional,standard|unconditional,13715,5.66353500016703
+124,OR,2,investigation OR front-runner,investigation|front-runner,4794,1.0242370003652468
+125,OR,2,dozen OR bywaters,dozen|bywaters,1507,0.4208240002299135
+126,DIFF,2,accounts DIFF scroll,accounts|scroll,6351,3.5813029999189894
+127,DIFF,2,focus DIFF meagan's,focus|meagan's,12350,4.136745000323572
+128,NESTED,4,(convertible AND rivals) OR (enables DIFF interchg_id),convertible|rivals|enables|interchg_id,1688,1.2481829999160254
+129,AND,2,cpa AND economist,cpa|economist,19,0.6645220000791596
+130,OR,2,appearance OR stare,appearance|stare,1102,0.22677199967802153
+131,AND,2,owns AND character,owns|character,67,0.70744000004197
+132,DIFF,2,clearly DIFF irani,clearly|irani,6188,2.2335080002449104
+133,NESTED,4,(simpson AND turbopark) OR (ubs DIFF yearlong),simpson|turbopark|ubs|yearlong,3209,1.0103630002049613
+134,OR,2,luce OR wscc,luce|wscc,3564,0.7236110000121698
+135,NESTED,4,(trading AND qwest) OR (coaching DIFF caes),trading|qwest|coaching|caes,725,13.261096999940492
+136,OR,2,peaking OR img33,peaking|img33,1585,0.3573409999262367
+137,AND,2,zealand AND pitch,zealand|pitch,4,0.4185869997854752
+138,DIFF,2,copying DIFF yates,copying|yates,6745,0.44287300033829524
+139,DIFF,2,affiliate DIFF mideast,affiliate|mideast,8876,3.863372000068921
+140,NESTED,4,(fashion AND intelligent) OR (logical DIFF occupying),fashion|intelligent|logical|occupying,809,0.6580970002687536
+141,OR,2,opposition OR grassley,opposition|grassley,2511,0.5180319999453786
+142,NESTED,4,(twiggs AND relative) OR (hat DIFF restores),twiggs|relative|hat|restores,917,0.885833000211278
+143,DIFF,2,spoke DIFF mcneill,spoke|mcneill,10822,3.987233000316337
+144,AND,2,everyday AND sub,everyday|sub,9,1.2509979997048504
+145,OR,2,communicating OR evi,communicating|evi,1345,0.3040090000467899
+146,DIFF,2,previously DIFF geiler,previously|geiler,9578,4.025571000056516
+147,NESTED,4,(ljm AND containing) OR (portfolios DIFF lipa),ljm|containing|portfolios|lipa,1097,0.8146659997692041
+148,OR,2,character OR maturity,character|maturity,1607,0.31188599996312405
+149,DIFF,2,pacific DIFF presumptuous,pacific|presumptuous,8774,4.305819999899541
+150,DIFF,2,home DIFF rto's,home|rto's,29638,13.88663199986695
+151,DIFF,2,world DIFF caption,world|caption,16959,4.797273999884055
+152,OR,2,japan OR so-called,japan|so-called,6015,0.8351930000571883
+153,OR,2,script OR eol-,script|eol-,1208,0.19662299973788322
+154,AND,2,promotional AND saunders,promotional|saunders,5,0.2793190001284529
+155,OR,2,dal OR lingers,dal|lingers,779,0.12946200013175257
+156,NESTED,4,(develops AND quarterback) OR (calendars DIFF decommission),develops|quarterback|calendars|decommission,2128,0.951643000007607
+157,AND,2,sampling AND core,sampling|core,29,2.658675000020594
+158,NESTED,4,(redmond AND desktop) OR (tradition DIFF kemaconsulting),redmond|desktop|tradition|kemaconsulting,656,1.2006669999209407
+159,NESTED,4,(officers AND automation) OR (targets DIFF cpn),officers|automation|targets|cpn,2075,1.8995549999090144
+160,NESTED,4,(palo AND tactics) OR (voluntarily DIFF soong),palo|tactics|voluntarily|soong,836,0.8839970000735775
+161,DIFF,2,los DIFF mcveigh,los|mcveigh,5900,2.789779999602615
+162,NESTED,4,(lassere AND erika) OR (writers DIFF researcher),lassere|erika|writers|researcher,1213,0.6426350000765524
+163,NESTED,4,(pelote AND sum) OR (authorizing DIFF wtg),pelote|sum|authorizing|wtg,719,0.8306899999297457
+164,DIFF,2,division DIFF bateman,division|bateman,5854,2.580192000095849
+165,NESTED,4,(alonso AND refused) OR (justice DIFF tampico),alonso|refused|justice|tampico,1933,1.0023210002145788
+166,AND,2,prof AND lane,prof|lane,11,0.605913000072178
+167,OR,2,yoder OR fwemindiv,yoder|fwemindiv,2052,0.4103269998267933
+168,DIFF,2,increased DIFF standardized,increased|standardized,8307,4.060311000102956
+169,OR,2,worksheet OR barge,worksheet|barge,3016,0.5834789999425993
+170,NESTED,4,(bottle AND currency) OR (monika DIFF buy-in),bottle|currency|monika|buy-in,766,0.871755999924062
+171,AND,2,mayor AND weldon,mayor|weldon,5,0.5856020002283913
+172,DIFF,2,black DIFF rogelio,black|rogelio,8377,3.8174389997038816
+173,NESTED,4,(hedge AND flights) OR (fossil DIFF dpritchard),hedge|flights|fossil|dpritchard,656,1.3637809997817385
+174,NESTED,4,(chile AND academics) OR (madrid DIFF jakenlaneysmom),chile|academics|madrid|jakenlaneysmom,532,0.3890299999511626
+175,AND,2,contends AND manipulating,contends|manipulating,79,0.24941500032582553
+176,NESTED,4,(repeated AND free) OR (wholly-owned DIFF itg),repeated|free|wholly-owned|itg,1021,16.14344399968104
+177,DIFF,2,fri DIFF squash,fri|squash,5929,3.0690879998473974
+178,NESTED,4,(wednesday's AND mark-to-market) OR (seventh DIFF hgo's),wednesday's|mark-to-market|seventh|hgo's,678,0.4963510000379756
+179,OR,2,curious OR kelliher,curious|kelliher,1366,0.27315599982102867
+180,DIFF,2,entire DIFF delegating,entire|delegating,10172,4.615726000338327
+181,AND,2,customize AND jeff's,customize|jeff's,1,0.9078230000341136
+182,NESTED,4,(malinowski-ball AND inquiries) OR (payables DIFF behrens),malinowski-ball|inquiries|payables|behrens,618,0.8799680003903632
+183,OR,2,dining OR foreignexchange,dining|foreignexchange,937,0.22505900005853618
+184,AND,2,closer AND climbed,closer|climbed,125,1.086506999854464
+185,OR,2,alexandra OR practising,alexandra|practising,662,0.17116899971370003
+186,OR,2,officers OR all's,officers|all's,4399,0.16276199994536
+187,NESTED,4,(broke AND herndon) OR (viruses DIFF dateline),broke|herndon|viruses|dateline,1235,1.1839150001833332
+188,DIFF,2,busy DIFF psinet,busy|psinet,5889,2.6395400000183145
+189,DIFF,2,often DIFF robert_anderson,often|robert_anderson,5951,2.21965899982024
+190,DIFF,2,double DIFF ton,double|ton,5279,2.27631100005965
+191,NESTED,4,(protect AND amitava) OR (majority DIFF nylon),protect|amitava|majority|nylon,4199,2.9397450002761616
+192,OR,2,theater OR cancer,theater|cancer,1785,0.3968870000790048
+193,AND,2,jafry AND rates,jafry|rates,19,3.2318019998456293
+194,OR,2,pictures OR mtg,pictures|mtg,5048,1.1404110000512446
+195,OR,2,assign OR diversification,assign|diversification,2613,0.5061900001237518
+196,NESTED,4,(transcanada AND merchant) OR (insist DIFF drop-down),transcanada|merchant|insist|drop-down,1062,1.2343700000201352
+197,NESTED,4,(gleason AND rosalee) OR (interior DIFF fourth-largest),gleason|rosalee|interior|fourth-largest,681,0.655725999877177
+198,OR,2,genia OR stupidest,genia|stupidest,957,0.2195209999626968
+199,AND,2,detmering AND suggestion,detmering|suggestion,5,0.6204470000739093
+200,DIFF,2,done DIFF bondholder,done|bondholder,26811,15.965500000220345
+201,AND,2,objected AND platforms,objected|platforms,13,0.4726279998976679
+202,NESTED,4,(approving AND permanent) OR (incorporated DIFF adf),approving|permanent|incorporated|adf,3877,2.4990879996948934
+203,OR,2,cold OR mplanners,cold|mplanners,3427,0.6112289997872722
+204,DIFF,2,consulting DIFF jpmfi,consulting|jpmfi,5279,2.6247649998367706
+205,AND,2,preferably AND unplanned,preferably|unplanned,2,0.29442700042636716
+206,AND,2,conclusions AND hospitals,conclusions|hospitals,28,0.895658999979787
+207,NESTED,4,(baseload AND pcg) OR (economics DIFF cpuctalkingpoints),baseload|pcg|economics|cpuctalkingpoints,3898,1.1705570000231091
+208,DIFF,2,following DIFF dealbook,following|dealbook,63029,22.289670999725786
+209,NESTED,4,(estate AND specifications) OR (superty DIFF willoughby),estate|specifications|superty|willoughby,1553,1.1267020004197548
+210,NESTED,4,(ballroom AND attaching) OR (harm DIFF lia),ballroom|attaching|harm|lia,1285,1.1660299996947288
+211,DIFF,2,waiting DIFF biren's,waiting|biren's,7336,2.8340949997982534
+212,NESTED,4,(slowly AND delegation) OR (ebay DIFF horizonoffshore),slowly|delegation|ebay|horizonoffshore,687,0.7305979997909162
+213,DIFF,2,federal DIFF sitter,federal|sitter,13238,4.623907999757648
+214,AND,2,connie AND titled,connie|titled,8,0.9052069999597734
+215,OR,2,burned OR kinneman's,burned|kinneman's,777,0.19058299994867411
+216,NESTED,4,(presently AND related) OR (develops DIFF fahrenheit),presently|related|develops|fahrenheit,1414,4.243868000230577
+217,OR,2,customized OR awake,customized|awake,1378,0.28808400020352565
+218,DIFF,2,regional DIFF engagements,regional|engagements,5605,2.733222999722784
+219,DIFF,2,com' DIFF mangers,com'|mangers,14692,4.2292749999433
+220,DIFF,2,responsibility DIFF phillips,responsibility|phillips,7925,3.992395999830478
+221,OR,2,travis OR cccccc,travis|cccccc,3835,0.1784199998837721
+222,NESTED,4,(tentatively AND muscle) OR (accessories DIFF sadler),tentatively|muscle|accessories|sadler,720,0.5604939997283509
+223,NESTED,4,(summarized AND trained) OR (yoho DIFF retirement),summarized|trained|yoho|retirement,1248,1.4073550000830437
+224,AND,2,wheel AND skean,wheel|skean,6,1.2292640003579436
+225,NESTED,4,(incredibly AND leff) OR (confused DIFF proverbs),incredibly|leff|confused|proverbs,1760,0.9300349997829471
+226,DIFF,2,cut DIFF icapwg,cut|icapwg,9442,3.813105000062933
+227,DIFF,2,independent DIFF unfilled,independent|unfilled,10389,3.7370820000433014
+228,DIFF,2,named DIFF bbb-'',named|bbb-'',12317,3.841292999823054
+229,NESTED,4,(preferences AND subscriptions) OR (boards DIFF woo),preferences|subscriptions|boards|woo,2231,1.706117000139784
+230,AND,2,misleading AND gen,misleading|gen,20,0.9399040000062087
+231,DIFF,2,ees DIFF pennino,ees|pennino,24958,14.703166000344936
+232,OR,2,hydro OR obsolete,hydro|obsolete,2673,0.6008139998812112
+233,NESTED,4,(ppa AND dahlke) OR (starter DIFF videoconference),ppa|dahlke|starter|videoconference,934,0.7429259999298665
+234,AND,2,discrimination AND automated,discrimination|automated,18,0.9201650000250083
+235,DIFF,2,bring DIFF peevey,bring|peevey,16915,6.706746999952884
+236,OR,2,rosalee OR uncertainty,rosalee|uncertainty,4937,0.7660119999854942
+237,OR,2,collected OR tentative,collected|tentative,3323,1.515055000254506
+238,AND,2,institution AND shoot,institution|shoot,9,0.9477200001128949
+239,OR,2,temp OR durrant,temp|durrant,918,0.22942599980524392
+240,AND,2,distinguished AND point,distinguished|point,70,11.960384999838425
+241,DIFF,2,activity DIFF roku,activity|roku,9492,3.265925000050629
+242,NESTED,4,(divided AND gregory) OR (cooperation DIFF holmgren),divided|gregory|cooperation|holmgren,4218,3.2904459999372193
+243,NESTED,4,(shift AND bid) OR (feed DIFF julie's),shift|bid|feed|julie's,1844,4.032927000025666
+244,AND,2,tor AND quickly,tor|quickly,56,3.260128999954759
+245,OR,2,filled OR spp's,filled|spp's,2881,0.567295999644557
+246,DIFF,2,including DIFF disputing,including|disputing,31414,9.096145000057732
+247,OR,2,bypass OR following-up,bypass|following-up,734,0.10745400004452677
+248,NESTED,4,(topock AND dadson) OR (courses DIFF lookin'),topock|dadson|courses|lookin',1790,0.5919089999224525
+249,NESTED,4,(bilateral AND redraft) OR (near-term DIFF yellow),bilateral|redraft|near-term|yellow,900,0.5615989998659643
+250,AND,2,anjam AND lights,anjam|lights,0,0.2779619999273564
+251,OR,2,theriot OR hase,theriot|hase,2015,0.2117570002155844
+252,OR,2,carey OR genia,carey|genia,1898,0.2604159999464173
+253,OR,2,settlement OR jaikishore,settlement|jaikishore,7836,2.4149880000550183
+254,NESTED,4,(cleaner AND comparing) OR (reagan DIFF evelyn),cleaner|comparing|reagan|evelyn,1839,1.0538669998823025
+255,OR,2,photos OR groppo,photos|groppo,1875,0.4463010000108625
+256,DIFF,2,janet DIFF regains,janet|regains,6414,2.4072369997156784
+257,DIFF,2,wilson DIFF temat,wilson|temat,5688,2.1914720000495436
+258,OR,2,armstrong OR deliverables,armstrong|deliverables,1855,0.4032609999740089
+259,OR,2,shirt OR noc,shirt|noc,1230,0.29685299978154944
+260,DIFF,2,coordinate DIFF mendez,coordinate|mendez,5434,2.537485999710043
+261,AND,2,recommended AND digital,recommended|digital,187,2.0572389998960716
+262,DIFF,2,announcement DIFF roma,announcement|roma,7642,2.5479179998910695
+263,DIFF,2,traders DIFF piazze,traders|piazze,10131,3.6458209997363156
+264,NESTED,4,(circulation AND gore) OR (jacobs DIFF gruden),circulation|gore|jacobs|gruden,770,0.6287770002018078
+265,DIFF,2,ancillary DIFF friersoncpa,ancillary|friersoncpa,8976,3.660690999822691
+266,NESTED,4,(thermal AND town) OR (probable DIFF jenny),thermal|town|probable|jenny,991,3.262153999912698
+267,NESTED,4,(eagle AND springs) OR (eecc DIFF salem),eagle|springs|eecc|salem,955,0.6355669997901714
+268,AND,2,asia AND walls,asia|walls,115,1.2511330000961607
+269,AND,2,thirty AND tag,thirty|tag,10,0.6521459999930812
+270,AND,2,blessed AND errors,blessed|errors,23,1.2823409997508861
+271,NESTED,4,(dwatkiss AND cooperate) OR (heightened DIFF bac),dwatkiss|cooperate|heightened|bac,545,0.5945980001342832
+272,OR,2,struggle OR reputations,struggle|reputations,1021,0.2287460001753061
+273,NESTED,4,(rohauer AND dig) OR (stream DIFF hassle-free),rohauer|dig|stream|hassle-free,1579,1.2198019999232201
+274,DIFF,2,brown DIFF enerfaxtext,brown|enerfaxtext,13267,4.283905999727722
+275,AND,2,factory AND enclosed,factory|enclosed,9,0.975361999735469
+276,DIFF,2,michelle DIFF eccl,michelle|eccl,10721,3.451806000157376
+277,NESTED,4,(janel AND people's) OR (aides DIFF thrived),janel|people's|aides|thrived,651,0.7007590002103825
+278,AND,2,cftc AND common,cftc|common,46,2.4392039999838744
+279,DIFF,2,cannot DIFF circumvent,cannot|circumvent,16009,4.422298000008595
+280,AND,2,fundraising AND xms,fundraising|xms,0,0.3168070002175227
+281,NESTED,4,(email_log AND written) OR (interstate DIFF krzysztof),email_log|written|interstate|krzysztof,2565,5.391513999711606
+282,DIFF,2,sanders DIFF scdenergy,sanders|scdenergy,7242,3.2303879997925833
+283,NESTED,4,(acquires AND suite) OR (believed DIFF europa),acquires|suite|believed|europa,2483,4.908275000161666
+284,OR,2,welfare OR crate,welfare|crate,690,0.26722100028564455
+285,NESTED,4,(bump AND elkins) OR (liquidity DIFF woman),bump|elkins|liquidity|woman,3109,2.508046999992075
+286,OR,2,westin OR expediting,westin|expediting,1112,0.4086929998265987
+287,DIFF,2,purposes DIFF wells,purposes|wells,8165,5.829987000197434
+288,NESTED,4,(stewart AND heavily) OR (comprise DIFF pig),stewart|heavily|comprise|pig,740,1.8041299999822513
+289,NESTED,4,(valero AND survey) OR (instantly DIFF tonya),valero|survey|instantly|tonya,860,1.1473290001049463
+290,NESTED,4,(quest AND tree) OR (hedy DIFF eca20010608b),quest|tree|hedy|eca20010608b,1109,0.6794669998271274
+291,DIFF,2,linda DIFF offer--,linda|offer--,10690,3.9413409999724536
+292,NESTED,4,(drinks AND renegotiate) OR (excluded DIFF yale),drinks|renegotiate|excluded|yale,1003,0.8416369996666617
+293,NESTED,4,(terminate AND mis) OR (non-refundable DIFF eci),terminate|mis|non-refundable|eci,713,0.7728229998065217
+294,AND,2,hate AND tommy,hate|tommy,19,0.6979019999562297
+295,DIFF,2,wilson DIFF mashed,wilson|mashed,5680,0.2897409999604861
+296,DIFF,2,nymex DIFF ongoing,nymex|ongoing,5353,3.3394429997315456
+297,DIFF,2,picture DIFF sakarias,picture|sakarias,6207,2.6045229997180286
+298,NESTED,4,(beef AND hasn't) OR (pop DIFF chaz),beef|hasn't|pop|chaz,1326,1.0442060001878417
+299,NESTED,4,(brochure AND viruses) OR (carey DIFF spousal),brochure|viruses|carey|spousal,1011,0.4800750002686982
+300,NESTED,4,(promotional AND statewide) OR (interruption DIFF characteristic),promotional|statewide|interruption|characteristic,600,0.533227999767405
+301,OR,2,stakeholder OR blip,stakeholder|blip,1069,0.24101200006043655
+302,OR,2,enquiries OR dipak,enquiries|dipak,681,0.15187100007096888
+303,AND,2,settings AND prohibit,settings|prohibit,3,0.3615910000007716
+304,NESTED,4,(current_efct_date AND dispute) OR (denny DIFF careful),current_efct_date|dispute|denny|careful,1101,1.7565279999871564
+305,OR,2,castillo OR reinvented,castillo|reinvented,1156,0.21902899970882572
+306,DIFF,2,energy DIFF assembled,energy|assembled,61889,22.67564100020536
+307,NESTED,4,(thanksgiving AND lesser) OR (undermine DIFF mcdonalds),thanksgiving|lesser|undermine|mcdonalds,563,1.0039059998234734
+308,AND,2,absorb AND emails,absorb|emails,5,0.7628400003341085
+309,NESTED,4,(embassy AND lng) OR (dean DIFF multi-product),embassy|lng|dean|multi-product,3817,1.377291000153491
+310,DIFF,2,planning DIFF pant,planning|pant,12761,4.014479000034044
+311,NESTED,4,(singer AND register) OR (leaf DIFF dziadek),singer|register|leaf|dziadek,632,2.0008530000268365
+312,NESTED,4,(chonawee AND devastated) OR (alonso DIFF eb1),chonawee|devastated|alonso|eb1,875,0.4765910002788587
+313,NESTED,4,(congressman AND turnover) OR (ryan DIFF zeroes),congressman|turnover|ryan|zeroes,4511,2.320944000075542
+314,AND,2,hyvl AND originals,hyvl|originals,144,1.0308020000593388
+315,OR,2,dudley OR canada's,dudley|canada's,1442,0.32423099992229254
+316,NESTED,4,(played AND mexico) OR (hayes DIFF phased),played|mexico|hayes|phased,1494,3.6238649995539163
+317,DIFF,2,going DIFF removal,going|removal,50595,21.60760999959166
+318,DIFF,2,grant DIFF kurt,grant|kurt,5586,2.9281890001584543
+319,DIFF,2,went DIFF resp,went|resp,12124,4.060034999838535
+320,NESTED,4,(turbines AND regularly) OR (baylor DIFF pipip),turbines|regularly|baylor|pipip,1120,1.2711290000879671
+321,OR,2,pace OR citi,pace|citi,2930,0.60562300041056
+322,AND,2,mkt AND opposing,mkt|opposing,6,0.38510099966515554
+323,OR,2,precious OR racquet,precious|racquet,1169,0.22891299977345625
+324,OR,2,maker OR meurer,maker|meurer,2245,0.4563899997265253
+325,DIFF,2,submitted DIFF denver's,submitted|denver's,9684,4.162279999945895
+326,AND,2,shocked AND threaten,shocked|threaten,28,0.24466800005029654
+327,DIFF,2,tracy DIFF gael,tracy|gael,6592,3.1090800002857577
+328,OR,2,safe OR furor,safe|furor,3872,0.9435289998691587
+329,DIFF,2,portfolio DIFF bothers,portfolio|bothers,7736,4.017768000267097
+330,NESTED,4,(adnan AND malcolm) OR (hass DIFF ghinners),adnan|malcolm|hass|ghinners,1219,1.4052820001779764
+331,OR,2,qualifications OR remnants,qualifications|remnants,1499,0.49407100004827953
+332,AND,2,awaiting AND complexity,awaiting|complexity,26,0.6501650000245718
+333,DIFF,2,preferred DIFF r-la,preferred|r-la,7939,3.7403960000119696
+334,DIFF,2,business DIFF clashes,business|clashes,56180,20.77144299983047
+335,NESTED,4,(anymore AND net) OR (destroyed DIFF multiclient),anymore|net|destroyed|multiclient,1268,12.960950000433513
+336,DIFF,2,huge DIFF jamal,huge|jamal,5703,1.234298999861494
+337,DIFF,2,product DIFF biggie,product|biggie,17253,6.179291000080411
+338,OR,2,clauses OR clouded,clauses|clouded,1042,0.22829599993201555
+339,OR,2,historic OR outing,historic|outing,1544,0.3720370000337425
+340,AND,2,anybody AND agency's,anybody|agency's,133,0.4684099999394675
+341,AND,2,resolutions AND offense,resolutions|offense,8,0.20920499991916586
+342,OR,2,subsidiaries OR central's,subsidiaries|central's,3673,0.5766570002379012
+343,DIFF,2,advice DIFF snowboarding,advice|snowboarding,6002,2.4856159998307703
+344,OR,2,upstream OR marketwatch,upstream|marketwatch,2837,0.6809930000599707
+345,DIFF,2,doug DIFF indonesia's,doug|indonesia's,8539,3.6448850000851962
+346,DIFF,2,secure DIFF dinari,secure|dinari,5429,2.1156329999030277
+347,DIFF,2,meter DIFF jul-02,meter|jul-02,5451,2.3796000000402273
+348,DIFF,2,subscription DIFF maharashtra's,subscription|maharashtra's,6030,2.2676359999422857
+349,AND,2,wording AND futures,wording|futures,27,4.468023000299581
+350,OR,2,jafry OR provisioning,jafry|provisioning,919,0.1619230001779215
+351,NESTED,4,(argentine AND accusations) OR (maintains DIFF dude),argentine|accusations|maintains|dude,1498,1.3484649998645182
+352,NESTED,4,(easier AND spikes) OR (counts DIFF endorsement),easier|spikes|counts|endorsement,1177,3.3218159996977192
+353,NESTED,4,(interruptible AND furthermore) OR (resident DIFF foundation's),interruptible|furthermore|resident|foundation's,966,1.5984349997779645
+354,DIFF,2,done DIFF pre-dinner,done|pre-dinner,26827,3.648746000180836
+355,OR,2,risky OR kansas,risky|kansas,3304,0.7314110002880625
+356,DIFF,2,deliver DIFF customer_fax,deliver|customer_fax,7451,2.800628000386496
+357,AND,2,back-up AND dal,back-up|dal,1,0.2198250003857538
+358,DIFF,2,individuals DIFF gpm,individuals|gpm,6933,2.4041289998422144
+359,AND,2,jeremy AND gary,jeremy|gary,319,4.437382000105572
+360,AND,2,margins AND fluctuations,margins|fluctuations,94,0.44106599989390816
+361,AND,2,paula AND ppt,paula|ppt,23,0.6670319999102503
+362,OR,2,perkins OR overcollection,perkins|overcollection,1494,0.3301699998701224
+363,DIFF,2,fast DIFF loughlin,fast|loughlin,6649,3.3976669997173303
+364,NESTED,4,(slot AND window) OR (ecar DIFF passover),slot|window|ecar|passover,594,1.3882589996683237
+365,AND,2,clem AND one-year,clem|one-year,0,0.3306690000499657
+366,NESTED,4,(pleading AND arts) OR (articles DIFF wellenius),pleading|arts|articles|wellenius,4564,2.6847720000660047
+367,DIFF,2,sorry DIFF sell'',sorry|sell'',17407,6.846719999884954
+368,NESTED,4,(ireland AND orleans) OR (optimism DIFF lars),ireland|orleans|optimism|lars,628,0.7863280002311512
+369,AND,2,launches AND dialogue,launches|dialogue,13,0.3427439996812609
+370,DIFF,2,off DIFF saic,off|saic,36971,18.384698999852844
+371,DIFF,2,version DIFF pot,version|pot,18870,7.617010000103619
+372,NESTED,4,(rolling AND mckay) OR (gillespie DIFF gif'),rolling|mckay|gillespie|gif',860,1.367987000321591
+373,AND,2,panel AND hass,panel|hass,24,0.14241500002754037
+374,OR,2,launched OR bergfelt,launched|bergfelt,3117,0.518016000114585
+375,OR,2,confidence OR lipp,confidence|lipp,3957,0.6958209996810183
+376,OR,2,dance OR willamette,dance|willamette,1169,205.55269300029977
+377,OR,2,wanting OR correlations,wanting|correlations,2051,0.4496540000218374
+378,AND,2,announcing AND ross,announcing|ross,99,1.4828620001026138
+379,OR,2,blast OR co-chair,blast|co-chair,1215,0.2480520001881814
+380,OR,2,dropped OR jarious,dropped|jarious,3321,0.5106260000502516
+381,AND,2,timothy AND news,timothy|news,329,12.163006000264431
+382,DIFF,2,tariff DIFF tuning,tariff|tuning,5659,1.837871000134328
+383,DIFF,2,work DIFF bare,work|bare,59718,21.00731399968936
+384,DIFF,2,regards DIFF deviation,regards|deviation,39474,17.52623800030051
+385,NESTED,4,(tank AND addresses) OR (questionnaire DIFF prize),tank|addresses|questionnaire|prize,763,1.3269700002638274
+386,NESTED,4,(eliminating AND prize) OR (hgovenar DIFF doral),eliminating|prize|hgovenar|doral,1101,0.6135540002105699
+387,AND,2,nonetheless AND semester,nonetheless|semester,6,0.37365700018199277
+388,OR,2,weisenmiller OR right-wing,weisenmiller|right-wing,572,0.13230500007921364
+389,AND,2,kumar AND economies,kumar|economies,19,0.24438600030407542
+390,DIFF,2,located DIFF republican-controlled,located|republican-controlled,9692,3.4813500001291686
+391,AND,2,agencies AND questar,agencies|questar,32,1.000714999918273
+392,NESTED,4,(pledge AND serious) OR (earnest DIFF ruddy-faced),pledge|serious|earnest|ruddy-faced,1279,2.3688629999014665
+393,NESTED,4,(trans_date AND resource) OR (peoples DIFF wgbh),trans_date|resource|peoples|wgbh,1688,3.3532620000187308
+394,OR,2,owner OR broaden,owner|broaden,4406,0.7202159999906144
+395,DIFF,2,agency DIFF rafi,agency|rafi,7236,2.563665000252513
+396,DIFF,2,don DIFF pascal,don|pascal,11486,3.364298000178678
+397,DIFF,2,associated DIFF blowjob,associated|blowjob,9786,3.2728080000197224
+398,NESTED,4,(emissions AND merchant) OR (ebiz DIFF smythe),emissions|merchant|ebiz|smythe,999,0.9860609998213477
+399,OR,2,individually OR cara's,individually|cara's,1369,0.28345700002319063
+400,OR,2,platforms OR otemachi,platforms|otemachi,1455,0.12732599998344085
+401,NESTED,4,(milligan AND cincinnati) OR (borders DIFF continuation),milligan|cincinnati|borders|continuation,719,0.6361329997162102
+402,DIFF,2,shapiro DIFF scardino,shapiro|scardino,10322,3.4492919999138394
+403,DIFF,2,stephanie DIFF duong,stephanie|duong,11622,3.4496359999138804
+404,NESTED,4,(bear AND barbara) OR (lannou DIFF travels),bear|barbara|lannou|travels,814,3.377712000201427
+405,AND,2,satisfaction AND tanya,satisfaction|tanya,12,3.145013999983348
+406,DIFF,2,debbie DIFF wincenty,debbie|wincenty,5519,2.1617059996970056
+407,DIFF,2,acceptance DIFF unit's,acceptance|unit's,6662,2.5125560000560654
+408,NESTED,4,(preserve AND bull) OR (owing DIFF interventures),preserve|bull|owing|interventures,633,0.7351409999500902
+409,AND,2,offshore AND ill,offshore|ill,57,0.5614209999293962
+410,DIFF,2,tomorrow DIFF x-track2,tomorrow|x-track2,27472,12.959822000084387
+411,OR,2,evaluate OR alfa,evaluate|alfa,2806,0.4645920002985804
+412,NESTED,4,(pilot AND stand) OR (memorial DIFF sffer1218th),pilot|stand|memorial|sffer1218th,1667,3.2045459997789294
+413,DIFF,2,either DIFF iraqi,either|iraqi,25662,12.473737999698642
+414,OR,2,seemingly OR skaff,seemingly|skaff,723,0.16324999978678534
+415,AND,2,aluminum AND fails,aluminum|fails,69,0.4747289999613713
+416,AND,2,owed AND presently,owed|presently,57,0.5462359999910404
+417,DIFF,2,ben DIFF breaching,ben|breaching,12735,3.420726000058494
+418,AND,2,prompt AND wayne,prompt|wayne,60,1.3137109999661334
+419,NESTED,4,(walk AND trans_date) OR (buyout DIFF reapply),walk|trans_date|buyout|reapply,719,0.904524999896239
+420,AND,2,laws AND rosman,laws|rosman,0,0.6054460000086692
+421,OR,2,tblloads OR cbi,tblloads|cbi,1545,0.10784799997054506
+422,NESTED,4,(fran AND onto) OR (circuit DIFF habiba),fran|onto|circuit|habiba,1494,1.525814000160608
+423,DIFF,2,study DIFF listener,study|listener,5768,2.2893609998391184
+424,AND,2,pda AND aware,pda|aware,3,3.0194119999578106
+425,OR,2,happening OR ascribe,happening|ascribe,2786,0.12846199979321682
+426,AND,2,slowdown AND transition,slowdown|transition,103,1.8604849997245765
+427,DIFF,2,fuel DIFF marz,fuel|marz,10084,3.807943000083469
+428,NESTED,4,(assistants AND nationally) OR (csfb DIFF suspicions),assistants|nationally|csfb|suspicions,1367,0.808178000170301
+429,OR,2,apps OR haldeman,apps|haldeman,762,0.1546210000924475
+430,AND,2,brochure AND recurring,brochure|recurring,7,0.21746199990957393
+431,AND,2,contracting AND til,contracting|til,2,0.4308009997657791
+432,DIFF,2,between DIFF bicycle,between|bicycle,41638,17.46955299995534
+433,NESTED,4,(measured AND code) OR (comprehensive DIFF o'connor),measured|code|comprehensive|o'connor,5173,5.258836999928462
+434,DIFF,2,marketing DIFF dumb,marketing|dumb,17597,5.556106999847543
+435,DIFF,2,recently DIFF authentication,recently|authentication,14213,3.698455000176182
+436,AND,2,discount AND transalta,discount|transalta,65,2.175060999888956
+437,NESTED,4,(bell AND nicolay) OR (content-transfer-encoding DIFF buccaneer),bell|nicolay|content-transfer-encoding|buccaneer,1457,1.475413999742159
+438,OR,2,hrs OR condoleezza,hrs|condoleezza,1166,0.20632600035241921
+439,DIFF,2,people DIFF grs,people|grs,34136,16.090704000362166
+440,AND,2,blachman AND purchase,blachman|purchase,77,12.633816000288789
+441,NESTED,4,(epe AND sanders) OR (repaid DIFF asps),epe|sanders|repaid|asps,614,0.5431709996628342
+442,NESTED,4,(hood AND delhi) OR (fortunately DIFF hyman),hood|delhi|fortunately|hyman,774,0.735466999685741
+443,NESTED,4,(targeted AND coverage) OR (schoolcraft DIFF suit),targeted|coverage|schoolcraft|suit,1530,2.46540099988124
+444,DIFF,2,reply DIFF bharsh,reply|bharsh,19976,16.27619600003527
+445,NESTED,4,(mcnallytemple AND plug) OR (parts DIFF advertises),mcnallytemple|plug|parts|advertises,3584,1.4219179997780884
+446,AND,2,proposing AND warnings,proposing|warnings,74,0.6701400002384617
+447,NESTED,4,(cure AND successful) OR (suffering DIFF fmackin),cure|successful|suffering|fmackin,1473,2.8974120000384573
+448,DIFF,2,greg DIFF whitewater,greg|whitewater,17140,5.694011999821669
+449,OR,2,wayne OR authenticated,wayne|authenticated,3827,0.10288900011801161
+450,AND,2,app AND inputs,app|inputs,0,0.3052050001315365
+451,OR,2,jsteffe OR dez,jsteffe|dez,669,0.19636500019259984
+452,DIFF,2,consistent DIFF wtc-0306,consistent|wtc-0306,6199,2.0841479999944568
+453,OR,2,woman OR clarissa,woman|clarissa,2766,0.20691099962277804
+454,OR,2,advertisement OR bayer,advertisement|bayer,2262,0.37457400003404473
+455,OR,2,milbank OR cornfield,milbank|cornfield,1294,0.23443500003850204
+456,AND,2,grand AND joey,grand|joey,7,0.37727800008724444
+457,NESTED,4,(programme AND amro) OR (validate DIFF debt-reduction),programme|amro|validate|debt-reduction,735,0.47696000001451466
+458,NESTED,4,(vargas AND curtailed) OR (ethics DIFF vino),vargas|curtailed|ethics|vino,854,0.406755999847519
+459,DIFF,2,account DIFF carmine,account|carmine,18556,3.6855470002592483
+460,DIFF,2,something DIFF spares,something|spares,21936,11.423602000377286
+461,AND,2,wholly AND cooperate,wholly|cooperate,31,0.25230599976566737
+462,DIFF,2,grant DIFF unexecuted,grant|unexecuted,5631,0.29666599994015996
+463,AND,2,wendy AND posed,wendy|posed,13,0.3686869999910414
+464,AND,2,benson AND pai,benson|pai,115,0.7285689998752787
+465,NESTED,4,(suzanne AND participants) OR (pdt DIFF henenberg),suzanne|participants|pdt|henenberg,1592,4.469127999982447
+466,AND,2,newswire AND entry,newswire|entry,69,2.246875999844633
+467,NESTED,4,(donahue AND ireland) OR (cancer DIFF depart),donahue|ireland|cancer|depart,997,0.6541379998452612
+468,NESTED,4,(two-day AND albeit) OR (connects DIFF bakernet),two-day|albeit|connects|bakernet,842,0.44193100029588095
+469,DIFF,2,watch DIFF b2c,watch|b2c,7497,2.5351459999001236
+470,OR,2,vault OR hrs,vault|hrs,1635,0.16820500013636774
+471,NESTED,4,(danny AND norton) OR (modem DIFF adopting),danny|norton|modem|adopting,747,0.9984169996641867
+472,OR,2,shop OR persists,shop|persists,4628,0.7182909998846299
+473,NESTED,4,(sp15 AND losers) OR (nyiso_tech_exchange DIFF bunkin),sp15|losers|nyiso_tech_exchange|bunkin,1067,0.5416529998001351
+474,OR,2,teco OR viagra,teco|viagra,1608,0.29233200029921136
+475,DIFF,2,eol DIFF mec,eol|mec,11312,3.541501000199787
+476,DIFF,2,ann DIFF quinst,ann|quinst,6576,2.1862789999431698
+477,AND,2,upgrades AND unfortunately,upgrades|unfortunately,92,2.9865200003769132
+478,NESTED,4,(ultimate AND elections) OR (carbon DIFF actuality),ultimate|elections|carbon|actuality,785,0.8633039997221204
+479,OR,2,johnston OR noel,johnston|noel,2443,0.6480629999714438
+480,OR,2,tbradley OR marci,tbradley|marci,660,0.14069700000618468
+481,DIFF,2,fwd DIFF poole's,fwd|poole's,6827,0.26768799989440595
+482,NESTED,4,(breakfast AND purchases) OR (tested DIFF danes),breakfast|purchases|tested|danes,1875,3.3406259999537724
+483,NESTED,4,(amr AND loved) OR (jerome DIFF redding),amr|loved|jerome|redding,662,0.7111459999578074
+484,AND,2,burlington AND postpone,burlington|postpone,2,0.27231700005359016
+485,DIFF,2,help DIFF jforney,help|jforney,57723,20.875731999694835
+486,DIFF,2,status DIFF missile,status|missile,19307,7.0490980001522985
+487,DIFF,2,interests DIFF fon,interests|fon,5850,2.6032649998342094
+488,OR,2,tie_point OR guerriero,tie_point|guerriero,2644,0.690634999955364
+489,OR,2,recruiting OR potent,recruiting|potent,3876,0.7844449996809999
+490,AND,2,citibank AND greeting,citibank|greeting,2,0.42867799993473454
+491,OR,2,fixing OR patchwork,fixing|patchwork,1013,0.2085090000036871
+492,OR,2,incorporate OR ttg,incorporate|ttg,2999,0.6013080001139315
+493,OR,2,disappointing OR evade,disappointing|evade,808,0.18737800019152928
+494,OR,2,seconds OR dbase,seconds|dbase,1301,0.2546709997659491
+495,DIFF,2,often DIFF freire,often|freire,5956,0.26397999999971944
+496,OR,2,random OR enlarge,random|enlarge,1241,0.23472199973184615
+497,DIFF,2,simple DIFF jsherman,simple|jsherman,5563,2.5210089997926843
+498,OR,2,clint OR zaccour,clint|zaccour,1503,0.3084570003011322
+499,NESTED,4,(lengthy AND convinced) OR (larson DIFF praxair),lengthy|convinced|larson|praxair,788,0.7348970002567512
+500,NESTED,4,(contributed AND jump) OR (unaware DIFF mdpc),contributed|jump|unaware|mdpc,922,1.1862309997923148
+501,OR,2,emphasized OR daimlerchrysler,emphasized|daimlerchrysler,767,0.15996000001905486
+502,DIFF,2,asap DIFF mayer,asap|mayer,8217,3.506633000142756
+503,AND,2,aes AND considering,aes|considering,386,3.4473089999664808
+504,OR,2,winner OR jennie,winner|jennie,2003,0.41224100004910724
+505,OR,2,puc's OR delene,puc's|delene,699,0.1618580004105752
+506,NESTED,4,(restructured AND dealt) OR (siliff DIFF shortages),restructured|dealt|siliff|shortages,542,0.9038950001922785
+507,NESTED,4,(organizations AND gallup) OR (demonstrated DIFF hard-pressed),organizations|gallup|demonstrated|hard-pressed,1103,1.040619999912451
+508,OR,2,independence OR sin,independence|sin,2251,0.4431369998201262
+509,DIFF,2,manager DIFF chairperson,manager|chairperson,17011,6.515036000109831
+510,DIFF,2,believe DIFF verbund,believe|verbund,28665,14.415899000141508
+511,DIFF,2,upcoming DIFF o'donnell,upcoming|o'donnell,5645,1.7634539999562548
+512,OR,2,millions OR counter-guarantee,millions|counter-guarantee,4587,0.7488430001103552
+513,NESTED,4,(mandola AND vegas) OR (thresa DIFF elamprecht),mandola|vegas|thresa|elamprecht,704,0.7716899999650195
+514,NESTED,4,(forthcoming AND tuesday) OR (doubtful DIFF sentiment),forthcoming|tuesday|doubtful|sentiment,857,12.137664999954723
+515,AND,2,advertisement AND matrix,advertisement|matrix,37,0.4596040002979862
+516,OR,2,on-site OR uest_type,on-site|uest_type,1049,0.20867599960183725
+517,NESTED,4,(sample AND presenting) OR (connect DIFF margueritekahn),sample|presenting|connect|margueritekahn,2149,2.164843999707955
+518,AND,2,invoice AND spirit,invoice|spirit,14,1.2619720000657253
+519,NESTED,4,(liquidation AND solicit) OR (chart DIFF bedroom),liquidation|solicit|chart|bedroom,3997,1.4084760000514507
+520,NESTED,4,(starter AND franchise) OR (respective DIFF newspubs),starter|franchise|respective|newspubs,4945,3.753695000341395
+521,OR,2,inception OR ronn,inception|ronn,1153,0.2279919999637059
+522,DIFF,2,suggested DIFF maureen,suggested|maureen,10145,4.0180880000662
+523,DIFF,2,revised DIFF advertisement2,revised|advertisement2,16488,5.723486000078992
+524,NESTED,4,(warner AND missing) OR (mortgage DIFF leung),warner|missing|mortgage|leung,1235,2.749749000031443
+525,AND,2,mccarthy AND pipitone,mccarthy|pipitone,4,0.23909999981697183
+526,AND,2,bull AND centre,bull|centre,10,0.22410999963540235
+527,DIFF,2,regulatory DIFF exclusively,regulatory|exclusively,15632,5.176081000172417
+528,DIFF,2,attempt DIFF unpaid,attempt|unpaid,5409,2.74284599981911
+529,DIFF,2,hours DIFF params,hours|params,16472,5.677808999735134
+530,AND,2,devon AND non-firm,devon|non-firm,0,0.34978399980900576
+531,DIFF,2,notice DIFF salmon,notice|salmon,23160,13.814869999805524
+532,DIFF,2,dollars DIFF jargon,dollars|jargon,8273,2.6348139999754494
+533,OR,2,jazz OR kumbalek,jazz|kumbalek,660,0.1609860000826302
+534,NESTED,4,(champion AND eva) OR (evolving DIFF venturewire),champion|eva|evolving|venturewire,857,0.516258000061498
+535,OR,2,larger OR barents,larger|barents,4033,0.6207639999047387
+536,NESTED,4,(implement AND allocate) OR (restore DIFF mode),implement|allocate|restore|mode,2428,2.670077000402671
+537,OR,2,amita OR cole,amita|cole,2169,0.3164199997627293
+538,DIFF,2,central DIFF walther,central|walther,13555,3.913110999747005
+539,NESTED,4,(nicor AND tmc) OR (kenny DIFF cups),nicor|tmc|kenny|cups,1170,0.36687700003312784
+540,AND,2,bee AND mba,bee|mba,20,0.36096999974688515
+541,DIFF,2,seems DIFF lowry,seems|lowry,12112,1.8202979999841773
+542,DIFF,2,works DIFF credible,works|credible,14913,2.2695860002386326
+543,DIFF,2,text DIFF inteq,text|inteq,10155,3.1662080000387505
+544,NESTED,4,(happenings AND kid) OR (attempted DIFF x-originalarrivaltime),happenings|kid|attempted|x-originalarrivaltime,1610,0.6236899998839363
+545,NESTED,4,(tackle AND deregulate) OR (describing DIFF phan),tackle|deregulate|describing|phan,1528,0.7373789999292057
+546,DIFF,2,established DIFF lemmons,established|lemmons,5511,1.7526480000924494
+547,NESTED,4,(begins AND copyrighted) OR (motor DIFF addendum),begins|copyrighted|motor|addendum,1074,0.9219799999300449
+548,DIFF,2,brown DIFF mayer,brown|mayer,13128,0.7810450001670688
+549,AND,2,promotions AND annually,promotions|annually,36,1.0027339999396645
+550,DIFF,2,bad DIFF faux,bad|faux,10009,3.085614000156056
+551,NESTED,4,(wishes AND upenn) OR (contractor DIFF simms'),wishes|upenn|contractor|simms',1571,0.8717090004211059
+552,AND,2,enthusiasm AND img,enthusiasm|img,4,0.2975749998768151
+553,NESTED,4,(justice AND sole) OR (recommendations DIFF groh),justice|sole|recommendations|groh,3920,3.569581999727234
+554,NESTED,4,(load_id AND ore) OR (pickup DIFF beleives),load_id|ore|pickup|beleives,653,0.5143220000718429
+555,OR,2,guaranties OR hull,guaranties|hull,2562,0.45956299982208293
+556,OR,2,fixes OR terabytes,fixes|terabytes,653,0.1249199999620032
+557,NESTED,4,(douglas AND peggy) OR (lynch DIFF clare),douglas|peggy|lynch|clare,4123,3.283102000295912
+558,DIFF,2,strictly DIFF ast,strictly|ast,11997,2.8096209998693666
+559,AND,2,weldon AND english,weldon|english,8,0.5134140001246124
+560,NESTED,4,(quoted-printable AND pressing) OR (disaster DIFF venerable),quoted-printable|pressing|disaster|venerable,1460,0.6198409996613918
+561,AND,2,nepool AND alone,nepool|alone,2,0.6859249997432926
+562,DIFF,2,care DIFF subsystem,care|subsystem,11032,3.3606199999667297
+563,DIFF,2,attend DIFF patent,attend|patent,16098,3.867554999942513
+564,NESTED,4,(arguing AND evolution) OR (urquhart DIFF partho),arguing|evolution|urquhart|partho,571,0.4687410000769887
+565,AND,2,logo AND benson,logo|benson,4,0.41289299997515627
+566,NESTED,4,(bureau AND recognition) OR (jweisgall DIFF forensic),bureau|recognition|jweisgall|forensic,873,0.7854240002416191
+567,OR,2,heading OR skin,heading|skin,3534,0.5521009998119553
+568,AND,2,summaries AND beat,summaries|beat,63,1.1767439996219764
+569,NESTED,4,(on-line AND ref) OR (deserves DIFF collaborating),on-line|ref|deserves|collaborating,815,0.9268019998671662
+570,AND,2,marcia AND deserved,marcia|deserved,4,0.27826399991681683
+571,DIFF,2,hear DIFF illustration,hear|illustration,13880,3.8085840001258475
+572,OR,2,sithe OR vivek,sithe|vivek,764,0.1582590002726647
+573,OR,2,liquidity OR dimitri,liquidity|dimitri,3383,0.17467099996792967
+574,OR,2,statistics OR victor's,statistics|victor's,2209,0.3294510001978779
+575,AND,2,recognition AND resist,recognition|resist,15,0.15706399972259533
+576,DIFF,2,messaging DIFF ceba,messaging|ceba,9508,3.6766370003533666
+577,OR,2,henderson OR pulse,henderson|pulse,1676,0.2903220001826412
+578,NESTED,4,(e-business AND leite) OR (balls DIFF salesperson),e-business|leite|balls|salesperson,685,0.5107780002617801
+579,AND,2,horton AND committees,horton|committees,130,1.0561929998402775
+580,AND,2,pelote AND wiggs,pelote|wiggs,2,0.21323400005712756
+581,DIFF,2,case DIFF arent,case|arent,24137,12.563555000269844
+582,OR,2,receivers OR buehler,receivers|buehler,1154,0.2382190000389528
+583,NESTED,4,(repairs AND fuel) OR (battery DIFF dump),repairs|fuel|battery|dump,831,0.4721300001619966
+584,OR,2,vary OR nrdc,vary|nrdc,2100,0.37518999988606083
+585,OR,2,boss OR mainstay,boss|mainstay,1716,0.31701500029157614
+586,OR,2,mahoney OR mortality,mahoney|mortality,1642,0.2913969997280219
+587,DIFF,2,replace DIFF exotic,replace|exotic,5267,0.4067250001753564
+588,DIFF,2,million DIFF unintelligible,million|unintelligible,18420,5.919832000017777
+589,DIFF,2,cost DIFF tek,cost|tek,24335,11.505810000016936
+590,DIFF,2,julie DIFF derated,julie|derated,7357,1.9585459999689192
+591,AND,2,enhancements AND objectives,enhancements|objectives,29,0.9714279999570863
+592,OR,2,abb OR deskheads,abb|deskheads,2674,0.4241560000082245
+593,DIFF,2,estimated DIFF unsubcribe,estimated|unsubcribe,5295,2.2306390001176624
+594,AND,2,night's AND staff,night's|staff,62,3.775246000259358
+595,AND,2,reduction AND halted,reduction|halted,132,0.6862869995529763
+596,DIFF,2,palmer DIFF boats,palmer|boats,6885,2.786376999665663
+597,NESTED,4,(last-minute AND confirm) OR (madison DIFF buzonas),last-minute|confirm|madison|buzonas,1177,3.133402000003116
+598,DIFF,2,search DIFF fryer,search|fryer,7019,2.1645079996233108
+599,NESTED,4,(nights AND net') OR (hawkins DIFF non-qualified),nights|net'|hawkins|non-qualified,1798,0.8305589999508811
+600,AND,2,circulation AND friends,circulation|friends,18,3.0606929999521526
+601,OR,2,courtesy OR sunlight,courtesy|sunlight,1353,0.24582800006101024
+602,NESTED,4,(backing AND sought) OR (mason DIFF schwarzkopf),backing|sought|mason|schwarzkopf,1874,1.0639249999258027
+603,OR,2,font OR distribuidora,font|distribuidora,1756,0.27026800034946064
+604,DIFF,2,noon DIFF bottoms,noon|bottoms,6150,2.38965200014718
+605,NESTED,4,(meant AND doubled) OR (levy DIFF parentage),meant|doubled|levy|parentage,1216,0.8872499997778505
+606,AND,2,lindsay AND sep,lindsay|sep,6,0.8381429997825762
+607,NESTED,4,(seats AND return-path) OR (communities DIFF tense),seats|return-path|communities|tense,1241,1.242629999978817
+608,OR,2,initially OR pounds,initially|pounds,4658,0.7513330001529539
+609,DIFF,2,canada DIFF schang,canada|schang,11400,3.085100000134844
+610,NESTED,4,(century AND pjm) OR (aides DIFF mcdonough),century|pjm|aides|mcdonough,708,0.9590730001036718
+611,DIFF,2,version DIFF hank,version|hank,18885,2.00949899999614
+612,NESTED,4,(unsure AND quebec) OR (charlene DIFF stoops),unsure|quebec|charlene|stoops,1119,0.4758290001518617
+613,NESTED,4,(wireless AND car) OR (unhappy DIFF alternative-energy),wireless|car|unhappy|alternative-energy,739,3.427722999731486
+614,NESTED,4,(negotiation AND identifying) OR (penman DIFF turks),negotiation|identifying|penman|turks,1015,0.9379540001646092
+615,AND,2,panel AND rio,panel|rio,98,0.39432799985661404
+616,NESTED,4,(masson AND iron) OR (vol DIFF skipper),masson|iron|vol|skipper,1856,0.7849889998396975
+617,AND,2,portable AND biggest,portable|biggest,98,2.272931999868888
+618,NESTED,4,(flows AND surplus) OR (sage DIFF wisc),flows|surplus|sage|wisc,875,1.0561600001892657
+619,NESTED,4,(oakland AND strictly) OR (weekends DIFF amber),oakland|strictly|weekends|amber,1429,1.1522519998834468
+620,OR,2,combine OR hairy,combine|hairy,1563,0.26258100024278974
+621,DIFF,2,again DIFF foxtrot,again|foxtrot,33752,15.557176000129402
+622,NESTED,4,(blockbuster AND cream) OR (spreads DIFF panicking),blockbuster|cream|spreads|panicking,1900,0.6278290002228459
+623,AND,2,shively AND health,shively|health,16,2.902235999954428
+624,NESTED,4,(montana AND branch) OR (incorrectly DIFF submittals),montana|branch|incorrectly|submittals,1025,0.6808529997215373
+625,OR,2,pep OR esimien,pep|esimien,2451,0.37190000011833035
+626,NESTED,4,(expressly AND thing) OR (mention DIFF geotools),expressly|thing|mention|geotools,4435,5.079744999875402
+627,OR,2,prof OR wfhenze,prof|wfhenze,866,0.06054700043023331
+628,NESTED,4,(inspection AND easter) OR (length DIFF reaps),inspection|easter|length|reaps,2828,0.8771699999670091
+629,OR,2,promotions OR klondike,promotions|klondike,1702,0.09462799971515778
+630,DIFF,2,pay DIFF there'll,pay|there'll,20851,11.601030000292667
+631,DIFF,2,representative DIFF leverages,representative|leverages,7670,1.8757650000225112
+632,NESTED,4,(hanks AND methodologies) OR (gas-fired DIFF therms),hanks|methodologies|gas-fired|therms,1775,0.6436439998651622
+633,AND,2,baltimore AND lord,baltimore|lord,21,0.5053649997535103
+634,DIFF,2,hereto DIFF rp2,hereto|rp2,5630,2.1763670001746505
+635,AND,2,yeung AND calo,yeung|calo,0,0.29856599985578214
+636,DIFF,2,applicable DIFF bama,applicable|bama,6834,2.3755000001983717
+637,OR,2,persuade OR stakeholders,persuade|stakeholders,1993,0.4047950001222489
+638,NESTED,4,(clarification AND morrow) OR (argues DIFF jan-mar),clarification|morrow|argues|jan-mar,884,0.6486729998869123
+639,NESTED,4,(recover AND cleared) OR (player DIFF flagstaff-sta3),recover|cleared|player|flagstaff-sta3,4727,3.1601250002495362
+640,AND,2,promise AND party,promise|party,485,10.010678000071493
+641,NESTED,4,(consequently AND toll-free) OR (debate DIFF amazement),consequently|toll-free|debate|amazement,2794,0.9903010000016366
+642,OR,2,landwehr OR infuriated,landwehr|infuriated,1411,0.2475329997650988
+643,NESTED,4,(dwr's AND select) OR (feasibility DIFF wcom),dwr's|select|feasibility|wcom,772,1.9260059998487122
+644,OR,2,steve's OR feat,steve's|feat,1114,0.077556000178447
+645,NESTED,4,(defend AND contributing) OR (lindy DIFF company-wide),defend|contributing|lindy|company-wide,1774,0.7980969999152876
+646,NESTED,4,(agmt AND enquiries) OR (californians DIFF eye-opening),agmt|enquiries|californians|eye-opening,1596,0.5767350003225147
+647,DIFF,2,difference DIFF infighting,difference|infighting,6590,2.627176999794756
+648,DIFF,2,deliver DIFF undelivered,deliver|undelivered,7443,0.3160450000905257
+649,OR,2,disconnect OR choir,disconnect|choir,705,0.22537000040756539
+650,DIFF,2,francisco DIFF remove',francisco|remove',8145,2.923588000157906
+651,OR,2,secrets OR antonoff,secrets|antonoff,671,0.19048600006499328
+652,DIFF,2,decisions DIFF scrimmage,decisions|scrimmage,6396,2.3743709998598206
+653,NESTED,4,(slide AND hemstock) OR (promptly DIFF jwildermuth),slide|hemstock|promptly|jwildermuth,1564,0.8511500000167871
+654,DIFF,2,existing DIFF sac,existing|sac,14045,4.59258899991255
+655,NESTED,4,(marla AND sir) OR (unix DIFF teal),marla|sir|unix|teal,631,0.40492200014341506
+656,OR,2,incredible OR troy,incredible|troy,3399,0.8903739999368554
+657,DIFF,2,thompson DIFF recap,thompson|recap,6312,2.744173999872146
+658,DIFF,2,appears DIFF viral,appears|viral,10094,3.3481969999229477
+659,DIFF,2,advice DIFF star-telegram,advice|star-telegram,6015,0.27939900019191555
+660,OR,2,assumed OR chaz,assumed|chaz,2432,0.47199299979183706
+661,DIFF,2,stuff DIFF larsson,stuff|larsson,8106,3.114294000170048
+662,DIFF,2,employees DIFF blind,employees|blind,22942,13.26618699977189
+663,OR,2,league OR convention,league|convention,3401,0.6611599997086159
+664,OR,2,commonwealth OR enrons,commonwealth|enrons,1055,0.24119899990182603
+665,AND,2,lloyd AND exclude,lloyd|exclude,0,0.7505459998355946
+666,DIFF,2,budget DIFF foreward,budget|foreward,6285,2.4428910001006443
+667,AND,2,delaney AND facing,delaney|facing,35,1.2531580000540998
+668,NESTED,4,(aguayo AND long-standing) OR (physically DIFF jaguars'),aguayo|long-standing|physically|jaguars',1158,0.6771900002604525
+669,OR,2,alberto OR lengths,alberto|lengths,850,0.20836800013057655
+670,DIFF,2,notify DIFF aglc,notify|aglc,14486,4.411376000007294
+671,AND,2,yearly AND binding,yearly|binding,13,2.773332999822742
+672,OR,2,shore OR nicholay,shore|nicholay,1077,0.2556269996603078
+673,AND,2,snovose AND proud,snovose|proud,7,0.587633000122878
+674,NESTED,4,(ord AND warning) OR (ramona DIFF mccarty),ord|warning|ramona|mccarty,567,1.2149829999543726
+675,NESTED,4,(t-shirt AND dividends) OR (coach DIFF cread),t-shirt|dividends|coach|cread,2510,1.0427870001876727
+676,AND,2,charged AND australian,charged|australian,145,2.986221999890404
+677,AND,2,enthusiastic AND takeover,enthusiastic|takeover,57,0.3061669999624428
+678,DIFF,2,calendar DIFF martinki,calendar|martinki,9748,3.6685209997813217
+679,NESTED,4,(overly AND hands) OR (suspicious DIFF skaravit),overly|hands|suspicious|skaravit,686,0.9333660000265809
+680,NESTED,4,(ectrt AND shippers) OR (staff's DIFF accompany),ectrt|shippers|staff's|accompany,643,1.0458320002726396
+681,DIFF,2,pay DIFF ibmus,pay|ibmus,20872,2.5927460001184954
+682,NESTED,4,(ogden AND margins) OR (inception DIFF boarding),ogden|margins|inception|boarding,743,0.377200000002631
+683,AND,2,furniture AND lieu,furniture|lieu,15,0.35225400006311247
+684,DIFF,2,bruce DIFF password-protected,bruce|password-protected,8016,2.7375529998607817
+685,OR,2,shippers OR e-book,shippers|e-book,2639,0.13226000010035932
+686,NESTED,4,(devoted AND inevitable) OR (accelerate DIFF tpsite),devoted|inevitable|accelerate|tpsite,1092,0.5919209997955477
+687,AND,2,zip AND traded,zip|traded,26,2.7303309998387704
+688,OR,2,imbalance OR jmcgrane,imbalance|jmcgrane,2980,0.5103789999338915
+689,DIFF,2,rates DIFF bids,rates|bids,14968,2.045795999947586
+690,DIFF,2,computer DIFF publicized,computer|publicized,11344,3.832046999832528
+691,NESTED,4,(westinghouse AND coo) OR (agendas DIFF sub-committee),westinghouse|coo|agendas|sub-committee,528,0.5902850002712512
+692,DIFF,2,feb DIFF murkowski's,feb|murkowski's,7856,0.35016999981962726
+693,OR,2,bringing OR azmin,bringing|azmin,4060,0.6690049999633629
+694,AND,2,sayre AND barnes,sayre|barnes,1,0.5183170001146209
+695,OR,2,governmental OR nebraskans,governmental|nebraskans,1404,0.2752840000539436
+696,DIFF,2,derivatives DIFF monterrey,derivatives|monterrey,6511,2.637402000345901
+697,DIFF,2,tax DIFF preside,tax|preside,11829,3.8165820001268003
+698,OR,2,gmt OR marisa,gmt|marisa,2707,0.48797199997352436
+699,NESTED,4,(attorneys AND jacobs) OR (questar DIFF peregrine),attorneys|jacobs|questar|peregrine,727,0.5569050003941811
+700,DIFF,2,relevant DIFF zwharton,relevant|zwharton,10652,3.782356000101572
+701,NESTED,4,(husser AND spi-ind) OR (powder DIFF quarterlty),husser|spi-ind|powder|quarterlty,652,0.4629019999811135
+702,OR,2,ari OR employing,ari|employing,878,0.17669399994701962
+703,AND,2,defend AND correlation,defend|correlation,4,0.22746800004824763
+704,DIFF,2,issue DIFF airtime,issue|airtime,32875,19.52209400042193
+705,AND,2,land AND thur,land|thur,0,1.0030039998127904
+706,OR,2,stoness OR shapiro's,stoness|shapiro's,1028,0.2853179998965061
+707,OR,2,sitting OR authentication,sitting|authentication,2794,0.6339099995784636
+708,NESTED,4,(teresa AND suspect) OR (watkiss DIFF racquet),teresa|suspect|watkiss|racquet,760,1.5879190000305243
+709,NESTED,4,(ends AND consisting) OR (exposed DIFF topock),ends|consisting|exposed|topock,1223,0.8295460002045729
+710,NESTED,4,(dept AND constitution) OR (compression DIFF liamidi),dept|constitution|compression|liamidi,1361,1.3103809997119242
+711,AND,2,fraud AND rumor,fraud|rumor,6,0.46192199988581706
+712,DIFF,2,shirley DIFF surprise,shirley|surprise,6173,3.9378870001200994
+713,NESTED,4,(hull AND review) OR (cheer DIFF assortment),hull|review|cheer|assortment,918,20.48170799980653
+714,AND,2,mention AND accounted,mention|accounted,141,0.3108089999841468
+715,DIFF,2,you've DIFF bullish,you've|bullish,6347,2.901253000345605
+716,AND,2,jmunoz AND sources,jmunoz|sources,46,3.176981000251544
+717,NESTED,4,(obligation AND teco) OR (drawn DIFF speculated),obligation|teco|drawn|speculated,1293,1.2282060001780337
+718,OR,2,x-mimeole OR measure's,x-mimeole|measure's,729,0.16407599969170406
+719,NESTED,4,(allegheny AND moon) OR (forthcoming DIFF zoellick),allegheny|moon|forthcoming|zoellick,1235,0.5622599996968347
+720,NESTED,4,(circumstances AND thomson) OR (earliest DIFF reinvention),circumstances|thomson|earliest|reinvention,3131,1.5681079999012582
+721,DIFF,2,robert DIFF finder,robert|finder,25023,12.848732999827917
+722,NESTED,4,(flores AND store) OR (dude DIFF kang),flores|store|dude|kang,743,0.9961689997908252
+723,AND,2,conditioning AND desk,conditioning|desk,178,3.934181000204262
+724,DIFF,2,names DIFF mortimer,names|mortimer,9610,4.05832200021905
+725,NESTED,4,(trang AND streaming) OR (rebuild DIFF bhp),trang|streaming|rebuild|bhp,630,0.5491840001923265
+726,OR,2,exports OR indy,exports|indy,1319,0.262542000200483
+727,OR,2,advisor OR maturing,advisor|maturing,2181,0.4091079999852809
+728,AND,2,automatically AND historic,automatically|historic,62,0.7628270000168413
+729,AND,2,attack AND influence,attack|influence,214,1.3043629996900563
+730,AND,2,docs AND increase,docs|increase,103,4.551739999897109
+731,NESTED,4,(gardner AND facility) OR (grade DIFF retrieve),gardner|facility|grade|retrieve,2119,4.732011000214698
+732,NESTED,4,(liked AND maintained) OR (alabama DIFF bureaucratic),liked|maintained|alabama|bureaucratic,1085,1.1893179998878622
+733,AND,2,colorado AND spectrum,colorado|spectrum,52,0.9604689998923277
+734,DIFF,2,reports DIFF kattner,reports|kattner,16663,7.188383000084286
+735,DIFF,2,quarter DIFF re-configuration,quarter|re-configuration,7929,0.5100240000501799
+736,DIFF,2,options DIFF byzantine,options|byzantine,16578,5.771013999947172
+737,OR,2,netherlands OR az3,netherlands|az3,879,0.18027499982053996
+738,OR,2,conservative OR blink,conservative|blink,1459,0.2925430003415386
+739,DIFF,2,off DIFF stripper,off|stripper,36998,5.239296000127069
+740,OR,2,div OR amy's,div|amy's,912,0.19227099983254448
+741,NESTED,4,(widespread AND marianne) OR (strategies DIFF mahesh),widespread|marianne|strategies|mahesh,4296,2.1579590002147597
+742,NESTED,4,(manipulate AND reunion) OR (surplus DIFF liberate),manipulate|reunion|surplus|liberate,1701,0.42307300009269966
+743,NESTED,4,(mcmichael AND twice) OR (simon DIFF mayors),mcmichael|twice|simon|mayors,1751,1.378980000026786
+744,OR,2,programme OR antarctica,programme|antarctica,758,0.04637400024876115
+745,NESTED,4,(strip AND mona) OR (cars DIFF hundt),strip|mona|cars|hundt,1783,198.79520399990724
+746,OR,2,wrapped OR winnipeg,wrapped|winnipeg,715,0.28543000007630326
+747,AND,2,inn AND excite,inn|excite,2,0.4630840003301273
+748,NESTED,4,(sudden AND det) OR (chase DIFF delist),sudden|det|chase|delist,3012,1.2627480000446667
+749,OR,2,operated OR hasan,operated|hasan,2288,0.5010499999116291
+750,DIFF,2,yourself DIFF temp,yourself|temp,6939,2.6336750001973996
+751,NESTED,4,(passengers AND trang) OR (hughes DIFF orchids),passengers|trang|hughes|orchids,3520,0.8472849999634491
+752,OR,2,rise OR nww1,rise|nww1,4362,0.8039350000217382
+753,NESTED,4,(killing AND org) OR (painewebber DIFF summarize),killing|org|painewebber|summarize,676,3.0451140000877785
+754,OR,2,controllers OR hatley,controllers|hatley,694,0.18481200004316634
+755,OR,2,gouging OR sinking,gouging|sinking,1356,0.27826299992739223
+756,DIFF,2,material DIFF structured,material|structured,13579,4.841685999963374
+757,OR,2,corpus OR deng,corpus|deng,811,0.1667970000198693
+758,AND,2,eva AND originator,eva|originator,1,0.20205200007694657
+759,OR,2,footnote OR low-tech,footnote|low-tech,817,0.16028000027290545
+760,OR,2,approving OR pastor,approving|pastor,1589,0.13924799986853031
+761,DIFF,2,huge DIFF aguirre,huge|aguirre,5711,0.2677269999367127
+762,NESTED,4,(portions AND party's) OR (pension DIFF socialize),portions|party's|pension|socialize,856,0.5266200000733079
+763,DIFF,2,systems DIFF accents,systems|accents,15466,4.3464390000735875
+764,NESTED,4,(knee AND rice) OR (kohli DIFF md29),knee|rice|kohli|md29,805,1.9797740001195052
+765,NESTED,4,(noncore AND fiber) OR (amp DIFF applauded),noncore|fiber|amp|applauded,531,0.5824059999213205
+766,DIFF,2,responsible DIFF flea,responsible|flea,13466,4.113744999813207
+767,AND,2,transparent AND soft,transparent|soft,18,0.8444340001005912
+768,OR,2,produce OR vavrek,produce|vavrek,5103,3.332114999921032
+769,NESTED,4,(janice AND gulf) OR (nom DIFF alief),janice|gulf|nom|alief,2540,1.6242919996329874
+770,OR,2,balanced OR teacher's,balanced|teacher's,1501,0.3021020002051955
+771,OR,2,fits OR weld,fits|weld,1168,0.22798199961471255
+772,DIFF,2,lisa DIFF soy,lisa|soy,15630,4.689270999733708
+773,NESTED,4,(partly AND marcus) OR (aden DIFF oba's),partly|marcus|aden|oba's,748,0.9389030001329957
+774,OR,2,proud OR hardygl,proud|hardygl,2954,0.11687999995046994
+775,NESTED,4,(ford AND deserved) OR (mcbride DIFF streamline),ford|deserved|mcbride|streamline,878,0.8569299998271163
+776,AND,2,dahlke AND overall,dahlke|overall,30,2.6739290001387417
+777,AND,2,blockbuster AND issues,blockbuster|issues,210,12.973534000138898
+778,NESTED,4,(bloomberg AND framework) OR (factors DIFF hav),bloomberg|framework|factors|hav,3963,2.1693909998248273
+779,OR,2,christi OR hooker,christi|hooker,5319,2.011451999806013
+780,NESTED,4,(montana AND whole) OR (comp DIFF corporates'),montana|whole|comp|corporates',1078,2.2108859998297703
+781,NESTED,4,(integrate AND touchdown) OR (verify DIFF membership),integrate|touchdown|verify|membership,4884,4.125946999920416
+782,NESTED,4,(canadian AND required) OR (dorland DIFF mastio),canadian|required|dorland|mastio,1914,12.942525999733334
+783,DIFF,2,region DIFF zahn,region|zahn,8450,2.9538989997490717
+784,AND,2,castillo AND supervisors,castillo|supervisors,6,0.2323049998267379
+785,OR,2,airport OR pgn,airport|pgn,3987,0.7361339999079064
+786,OR,2,strip OR royalties,strip|royalties,2330,0.23831099997551064
+787,DIFF,2,stanley DIFF mous,stanley|mous,5504,2.4283519996970426
+788,DIFF,2,responses DIFF feb-02,responses|feb-02,5634,2.108012000007875
+789,AND,2,honest AND mad,honest|mad,11,0.8506909998686751
+790,NESTED,4,(lady AND fares) OR (logical DIFF algeria),lady|fares|logical|algeria,776,0.6648270000368939
+791,DIFF,2,edward DIFF flyer,edward|flyer,6551,2.665373000127147
+792,AND,2,cool AND regulate,cool|regulate,58,0.9914990000652324
+793,NESTED,4,(detroit AND shaun) OR (tblintchg_impexp DIFF kurt),detroit|shaun|tblintchg_impexp|kurt,1353,0.6617899998673238
+794,AND,2,terrific AND subscribed,terrific|subscribed,12,0.6640230003540637
+795,AND,2,selections AND pump,selections|pump,33,0.23631000021850923
+796,DIFF,2,court DIFF faq,court|faq,8038,2.999808999902598
+797,AND,2,rooms AND tab,rooms|tab,42,2.1555850003096566
+798,NESTED,4,(ruth AND unless) OR (roberto DIFF dangerous),ruth|unless|roberto|dangerous,690,3.1983200001377554
+799,DIFF,2,track DIFF unedited,track|unedited,8365,3.426161999868782
+800,AND,2,rita AND out-of-state,rita|out-of-state,13,1.019585999983974
+801,AND,2,keeps AND upgrade,keeps|upgrade,92,2.05679800001235
+802,NESTED,4,(objected AND programs) OR (coleman DIFF classification),objected|programs|coleman|classification,1908,2.142974999969738
+803,OR,2,counting OR michael713-345-3251,counting|michael713-345-3251,1075,0.2075140000670217
+804,DIFF,2,canada DIFF fools,canada|fools,11375,0.7890239999142068
+805,AND,2,ass AND hess,ass|hess,1,0.5476999999700638
+806,AND,2,numerous AND label,numerous|label,96,0.9838910000325995
+807,OR,2,reunion OR crash,reunion|crash,1509,0.21842800015292596
+808,DIFF,2,watch DIFF n-5638,watch|n-5638,7505,0.28057000008629984
+809,NESTED,4,(niagara AND convince) OR (mobile DIFF southfield),niagara|convince|mobile|southfield,4610,2.576348000275175
+810,DIFF,2,exposure DIFF shortlist,exposure|shortlist,5709,1.43183600039265
+811,NESTED,4,(substantially AND joanne) OR (consistency DIFF asp'),substantially|joanne|consistency|asp',1039,0.7988030001797597
+812,NESTED,4,(appointed AND marcia) OR (sce DIFF change's),appointed|marcia|sce|change's,3643,1.662072000272019
+813,DIFF,2,proprietary DIFF burkholder,proprietary|burkholder,5619,2.013749000070675
+814,AND,2,hub AND importantly,hub|importantly,32,1.2097849999008758
+815,OR,2,westbrook OR r-iowa,westbrook|r-iowa,1486,0.3401320000193664
+816,OR,2,subjects OR pre-register,subjects|pre-register,812,0.15583100002913852
+817,DIFF,2,peter DIFF factory,peter|factory,11937,3.8929419997657533
+818,AND,2,california AND hills,california|hills,462,12.729443999887735
+819,NESTED,4,(nda AND military) OR (finish DIFF colleges),nda|military|finish|colleges,3356,1.7059120000340044
+820,AND,2,heating AND connects,heating|connects,146,0.12114199989810004
+821,NESTED,4,(troubles AND unsuccessful) OR (marilyn DIFF eb3838),troubles|unsuccessful|marilyn|eb3838,1143,0.5731370001740288
+822,AND,2,host AND released,host|released,392,2.516771000045992
+823,DIFF,2,asap DIFF plastic,asap|plastic,8227,1.530685000034282
+824,DIFF,2,transfer DIFF abshire,transfer|abshire,8435,1.5384559997073666
+825,AND,2,reschedule AND wider,reschedule|wider,0,0.30231699975047377
+826,NESTED,4,(unjust AND tracy) OR (improper DIFF flashy),unjust|tracy|improper|flashy,751,0.3573340000002645
+827,OR,2,barrett OR affection,barrett|affection,1030,0.12313599972912925
+828,OR,2,taught OR econometrics,taught|econometrics,874,0.10009000015998026
+829,OR,2,age OR concentrates,age|concentrates,3081,0.3188160003446683
+830,DIFF,2,generation DIFF resco,generation|resco,15161,2.398914999957924
+831,OR,2,generator OR analogy,generator|analogy,4294,0.4048490000059246
+832,NESTED,4,(fiscal AND nora) OR (gas-fired DIFF unscathed),fiscal|nora|gas-fired|unscathed,1803,0.5039989996475924
+833,AND,2,harvard AND mgmt,harvard|mgmt,11,0.5879450000065845
+834,OR,2,varying OR teke,varying|teke,784,0.0959260000854556
+835,NESTED,4,(erica AND graduate) OR (visa DIFF successes),erica|graduate|visa|successes,1226,0.7292689997484558
+836,OR,2,masters OR policies,masters|policies,5759,1.361109999834298
+837,NESTED,4,(luncheon AND variable) OR (sweden DIFF sensor),luncheon|variable|sweden|sensor,650,0.662767999983771
+838,NESTED,4,(jake AND copyrighted) OR (retailer DIFF ksgwww),jake|copyrighted|retailer|ksgwww,639,0.4594460001499101
+839,OR,2,massive OR mail2,massive|mail2,1901,0.3370130002622318
+840,OR,2,probability OR redir,probability|redir,1290,0.23096900031305267
+841,OR,2,barney OR pepco,barney|pepco,1508,0.27381900008549565
+842,DIFF,2,diego DIFF hauck,diego|hauck,6134,2.5551090002409182
+843,NESTED,4,(presidents AND justice) OR (debts DIFF gimmicks),presidents|justice|debts|gimmicks,1684,0.6594259998564667
+844,DIFF,2,shortly DIFF tes,shortly|tes,5490,2.2290750002866844
+845,DIFF,2,too DIFF westbrook's,too|westbrook's,25852,12.840017999678821
+846,OR,2,matthews OR cutback,matthews|cutback,984,0.22368600002664607
+847,OR,2,ramirez OR thrived,ramirez|thrived,846,0.041478000184724806
+848,OR,2,verification OR laughs,verification|laughs,1420,0.29413799984467914
+849,AND,2,chaos AND barnett,chaos|barnett,3,0.2832229997693503
+850,NESTED,4,(plain AND wealth) OR (science DIFF parish),plain|wealth|science|parish,2161,1.6021459996409249
+851,OR,2,garrett OR dt's,garrett|dt's,826,0.2063560000351572
+852,NESTED,4,(safe AND prepay) OR (lamb DIFF thestandard),safe|prepay|lamb|thestandard,930,0.4679979997490591
+853,NESTED,4,(corey AND premiums) OR (deliverables DIFF bfl),corey|premiums|deliverables|bfl,547,0.34760400012601167
+854,NESTED,4,(ricky AND agreements) OR (stalled DIFF vittal),ricky|agreements|stalled|vittal,664,2.8484980002758675
+855,AND,2,calgary AND square,calgary|square,47,1.371235000078741
+856,DIFF,2,say DIFF carrel,say|carrel,20555,11.46801000004416
+857,AND,2,lone AND quarterback,lone|quarterback,35,0.25194800036842935
+858,DIFF,2,grant DIFF d-palo,grant|d-palo,5607,0.2530350002416526
+859,AND,2,referenced AND rice,referenced|rice,46,2.360152000164817
+860,DIFF,2,recent DIFF bid-ask,recent|bid-ask,17145,6.053185999917332
+861,OR,2,lock OR jkradin,lock|jkradin,1352,0.2692530001695559
+862,NESTED,4,(deadlines AND stalled) OR (ews DIFF screamed),deadlines|stalled|ews|screamed,2836,0.9454089999962889
+863,AND,2,gilbert-smith AND terry,gilbert-smith|terry,7,2.2372890002770873
+864,DIFF,2,relevant DIFF terminating,relevant|terminating,10569,0.7923459997982718
+865,AND,2,battery AND comnes,battery|comnes,2,0.54692999992767
+866,DIFF,2,updated DIFF shelved,updated|shelved,13501,3.5024399999201705
+867,NESTED,4,(ladwp AND believed) OR (stout DIFF presenation),ladwp|believed|stout|presenation,1077,0.41533500007062685
+868,DIFF,2,storage DIFF blaine,storage|blaine,9370,3.322814000057406
+869,NESTED,4,(spec AND coding) OR (hits DIFF charter),spec|coding|hits|charter,1687,0.7910110002740112
+870,DIFF,2,those DIFF overseer,those|overseer,42270,16.752380000070843
+871,AND,2,letters AND mandate,letters|mandate,72,0.3187779998370388
+872,OR,2,korea OR machinery,korea|machinery,1368,0.2784169996630226
+873,OR,2,argued OR gripe,argued|gripe,1685,0.29671900028915843
+874,NESTED,4,(kendrick AND closest) OR (srrs DIFF flaherty),kendrick|closest|srrs|flaherty,2179,0.7174140000643092
+875,OR,2,coach OR jdaghorn,coach|jdaghorn,2526,0.09082899987333803
+876,NESTED,4,(financials AND sara) OR (procedural DIFF okc),financials|sara|procedural|okc,882,3.3412100001442013
+877,OR,2,connecticut OR aex,connecticut|aex,1272,0.2773409996734699
+878,NESTED,4,(customize AND year) OR (gayle DIFF impaired),customize|year|gayle|impaired,1422,13.26963200017417
+879,OR,2,excluding OR charvey2,excluding|charvey2,1937,0.13694800009034225
+880,AND,2,peaker AND sandra,peaker|sandra,54,2.1396110000750923
+881,OR,2,maintains OR royalbank,maintains|royalbank,1621,0.15249399984895717
+882,OR,2,rex OR workload,rex|workload,1770,0.27073000001109904
+883,DIFF,2,fast DIFF aec's,fast|aec's,6651,0.26133199980904465
+884,DIFF,2,prepare DIFF five-,prepare|five-,7579,2.534089999699063
+885,NESTED,4,(tier AND increases) OR (stream DIFF maloy),tier|increases|stream|maloy,1659,1.020288999825425
+886,NESTED,4,(wider AND schroeder) OR (defaulted DIFF nagesh),wider|schroeder|defaulted|nagesh,665,0.41897700020854245
+887,DIFF,2,julie DIFF reiner,julie|reiner,7349,0.2897690001191222
+888,AND,2,rtf AND revenues,rtf|revenues,5,0.7381820000773587
+889,DIFF,2,markets DIFF network's,markets|network's,25175,8.73255699980291
+890,DIFF,2,trade DIFF n1549,trade|n1549,25314,6.848629999694822
+891,DIFF,2,he's DIFF rational,he's|rational,6416,1.9311109999762266
+892,NESTED,4,(configuration AND tool) OR (ole DIFF gag),configuration|tool|ole|gag,1003,1.055421999808459
+893,NESTED,4,(appointed AND blessed) OR (bonneville DIFF umbower),appointed|blessed|bonneville|umbower,886,0.2766110001175548
+894,OR,2,opposing OR browning,opposing|browning,1335,0.1284059999306919
+895,NESTED,4,(desks AND guaranty) OR (implications DIFF abernathy),desks|guaranty|implications|abernathy,2506,1.6275320003842353
+896,NESTED,4,(wellness AND quickly) OR (bite DIFF restrained),wellness|quickly|bite|restrained,639,0.39281399995161337
+897,AND,2,hudson AND chart,hudson|chart,28,0.2971539997815853
+898,OR,2,jorge OR invitee,jorge|invitee,730,0.1418930000909313
+899,NESTED,4,(band AND appropriations) OR (logging DIFF ncua),band|appropriations|logging|ncua,1353,0.6640619999416231
+900,NESTED,4,(walked AND caiso) OR (trial DIFF cortes),walked|caiso|trial|cortes,3696,1.364288000331726
+901,DIFF,2,received DIFF americas-office,received|americas-office,47634,13.37912300004973
+902,OR,2,handful OR palestinians,handful|palestinians,1179,0.27940600011788774
+903,OR,2,heights OR perrygas,heights|perrygas,743,0.16864700000951416
+904,NESTED,4,(bobby AND scanned) OR (contributions DIFF furches),bobby|scanned|contributions|furches,3241,1.1736899996321881
+905,AND,2,exists AND eileenk,exists|eileenk,15,0.4069809997417906
+906,DIFF,2,applications DIFF meyer,applications|meyer,8339,3.3518679997541767
+907,NESTED,4,(admission AND rush) OR (armstrong DIFF doubleclick),admission|rush|armstrong|doubleclick,1355,0.7544969998889428
+908,OR,2,investigations OR aid,investigations|aid,3627,0.7655429999431362
+909,NESTED,4,(paulo AND smutny-jones) OR (rivals DIFF spreading),paulo|smutny-jones|rivals|spreading,533,0.6595509998987836
+910,NESTED,4,(beef AND wood) OR (benefited DIFF inconsistency),beef|wood|benefited|inconsistency,711,0.7243449999805307
+911,OR,2,female OR impairing,female|impairing,685,0.1328339999417949
+912,DIFF,2,monitor DIFF overreaction,monitor|overreaction,5189,1.9699530002981192
+913,NESTED,4,(terminated AND kids) OR (deregulate DIFF raislerk),terminated|kids|deregulate|raislerk,691,1.2037030001010862
+914,OR,2,welch OR constant,welch|constant,1766,0.2990829998452682
+915,DIFF,2,spot DIFF now's,spot|now's,8494,3.213503000097262
+916,OR,2,capable OR combing,capable|combing,1711,0.32947099998636986
+917,DIFF,2,recently DIFF gallatin,recently|gallatin,14240,0.6499189998976362
+918,DIFF,2,coal DIFF sharer,coal|sharer,5222,2.0798460000150953
+919,AND,2,shot AND clement,shot|clement,30,0.8725130001039361
+920,AND,2,announcing AND anne,announcing|anne,34,1.089118999971106
+921,OR,2,row OR crises,row|crises,2430,0.39801499997338396
+922,DIFF,2,express DIFF getaways,express|getaways,5415,2.1319370002856886
+923,NESTED,4,(constantly AND district) OR (surface DIFF parkinson),constantly|district|surface|parkinson,1056,0.9072709999600193
+924,DIFF,2,outstanding DIFF jesuit,outstanding|jesuit,7154,2.2566200000255776
+925,NESTED,4,(nonetheless AND environment) OR (sid DIFF psc),nonetheless|environment|sid|psc,1070,1.9071799997618655
+926,NESTED,4,(sandherr AND advocates) OR (darveaux DIFF johansen),sandherr|advocates|darveaux|johansen,777,0.6900570001562301
+927,NESTED,4,(directories AND composed) OR (broke DIFF midcon's),directories|composed|broke|midcon's,1662,0.4124269999010721
+928,AND,2,breathitt AND accepted,breathitt|accepted,67,1.9345969999449153
+929,NESTED,4,(kmccrea AND bug) OR (lend DIFF neutral),kmccrea|bug|lend|neutral,567,0.6173599999783619
+930,NESTED,4,(trends AND bonuses) OR (fruit DIFF pngc),trends|bonuses|fruit|pngc,671,0.6439240000872815
+931,NESTED,4,(colleague AND harm) OR (hotte DIFF foy),colleague|harm|hotte|foy,658,0.5478600000969891
+932,DIFF,2,description DIFF x0643,description|x0643,8300,2.9557670000031067
+933,OR,2,kaiser OR contracts',kaiser|contracts',1048,0.18014300030699815
+934,DIFF,2,payments DIFF celeste,payments|celeste,6549,2.8118629998061806
+935,AND,2,intent AND mesa,intent|mesa,55,1.3395539999692119
+936,AND,2,bonus AND won,bonus|won,232,2.5716430000102264
+937,NESTED,4,(switched AND attached) OR (aligned DIFF karim),switched|attached|aligned|karim,683,40.565027999946324
+938,OR,2,bates OR outrageous,bates|outrageous,1231,0.3531130000737903
+939,DIFF,2,own DIFF infinite,own|infinite,21247,10.436814000058803
+940,AND,2,analytics AND espeak,analytics|espeak,0,0.4112560000066878
+941,DIFF,2,soon DIFF manger,soon|manger,32051,10.907623000093736
+942,OR,2,congratulations OR cashley,congratulations|cashley,4289,0.8793520000835997
+943,DIFF,2,picture DIFF sandman,picture|sandman,6209,0.4479079998418456
+944,OR,2,married OR toggle,married|toggle,1339,0.42961400004060124
+945,AND,2,dat AND generally,dat|generally,19,2.635218000250461
+946,AND,2,concluded AND marquez,concluded|marquez,14,1.021363999825553
+947,AND,2,historical AND exploration,historical|exploration,89,1.8266639999637846
+948,NESTED,4,(sound AND net) OR (footnote DIFF bancboston),sound|net|footnote|bancboston,1834,1.6449029999421327
+949,AND,2,cultural AND avoiding,cultural|avoiding,15,0.3147229999740375
+950,OR,2,ups OR barrett,ups|barrett,2136,0.23896700031400542
+951,OR,2,accessed OR skinner,accessed|skinner,2182,0.39934999995239195
+952,AND,2,relatively AND protocol,relatively|protocol,94,1.3377000000218686
+953,DIFF,2,policy DIFF co's,policy|co's,18368,6.105711000145675
+954,OR,2,heidi OR farther,heidi|farther,1892,0.4101079998690693
+955,OR,2,completion OR radix,completion|radix,3967,0.5895649997000874
+956,AND,2,alj AND promised,alj|promised,16,0.8872909997990064
+957,NESTED,4,(treasurer AND telecom) OR (britt DIFF surveyed),treasurer|telecom|britt|surveyed,969,1.067784000042593
+958,NESTED,4,(newenergy AND o'connell) OR (youngblood DIFF brunt),newenergy|o'connell|youngblood|brunt,595,0.5363880000004428
+959,AND,2,sutter AND mexico,sutter|mexico,35,0.20157400012976723
+960,OR,2,shelk OR ngi,shelk|ngi,1205,0.24687800032552332
+961,NESTED,4,(contractor AND brawner) OR (acknowledged DIFF worlds),contractor|brawner|acknowledged|worlds,1689,0.685685000007652
+962,OR,2,expires OR theatlantic,expires|theatlantic,1950,0.3604749999794876
+963,AND,2,describe AND sutter,describe|sutter,8,0.3698850000546372
+964,DIFF,2,extra DIFF wp-02-01,extra|wp-02-01,5744,2.159262000077433
+965,AND,2,alfred AND benchmark,alfred|benchmark,16,0.6152890000521438
+966,OR,2,arguing OR soleil,arguing|soleil,1120,0.0548279999748047
+967,OR,2,bio OR jdilg,bio|jdilg,801,0.15878200019869837
+968,DIFF,2,resource DIFF industry's,resource|industry's,6808,0.5953330000920687
+969,OR,2,img OR d-ca,img|d-ca,1219,0.1353739999103709
+970,AND,2,strip AND fb10sp,strip|fb10sp,15,0.2394379998804652
+971,AND,2,visits AND check,visits|check,227,13.158958000076382
+972,DIFF,2,jan DIFF solis,jan|solis,13373,3.808135999861406
+973,NESTED,4,(lean AND diversified) OR (permanently DIFF rmorgan),lean|diversified|permanently|rmorgan,1334,0.6024849999448634
+974,OR,2,origin OR airbus,origin|airbus,758,0.16186399989237543
+975,AND,2,boston AND increased,boston|increased,650,2.617127999656077
+976,AND,2,schneider AND memory,schneider|memory,43,0.5576130001827551
+977,AND,2,csu AND whole,csu|whole,20,0.23206500009109732
+978,NESTED,4,(thousand AND pverde_5_devers) OR (observers DIFF schlumbergersema),thousand|pverde_5_devers|observers|schlumbergersema,864,0.7576879997941433
+979,NESTED,4,(lift AND thrown) OR (ending DIFF jmcwhite),lift|thrown|ending|jmcwhite,3714,1.7922350002663734
+980,OR,2,congressional OR bin,congressional|bin,2650,0.5393380001805781
+981,DIFF,2,place DIFF covariance,place|covariance,32776,16.60155100034899
+982,OR,2,principals OR competitively,principals|competitively,1011,0.24722899979678914
+983,DIFF,2,steffes DIFF deutsch,steffes|deutsch,11251,3.075393000017357
+984,AND,2,doe AND surprises,doe|surprises,6,0.8554979999644274
+985,OR,2,holidays OR marathon-com,holidays|marathon-com,4277,0.69971999982954
+986,AND,2,workshops AND i'd,workshops|i'd,42,3.9275760000236914
+987,DIFF,2,association DIFF cecelia,association|cecelia,6738,2.6552509998509777
+988,OR,2,baby OR transmitted,baby|transmitted,6465,1.3824790003127418
+989,OR,2,authors OR lives,authors|lives,4200,0.7706970000072033
+990,OR,2,endorsed OR rfg,endorsed|rfg,1233,0.21621599989885
+991,DIFF,2,problem DIFF mann's,problem|mann's,20461,11.006339999767079
+992,OR,2,ogden-energy OR utils,ogden-energy|utils,873,0.1772099999470811
+993,AND,2,trained AND plans,trained|plans,109,3.3075259998440742
+994,DIFF,2,dennis DIFF taunting,dennis|taunting,5567,0.25677800022094743
+995,DIFF,2,charges DIFF newpower,charges|newpower,8568,3.4553350001260696
+996,DIFF,2,offices DIFF slab,offices|slab,6326,1.419015000010404
+997,DIFF,2,address DIFF yes-man,address|yes-man,38751,16.71679699984452
+998,OR,2,bibi OR staffer,bibi|staffer,1856,0.42617999997673905
+999,DIFF,2,placed DIFF transitional,placed|transitional,5701,2.3445890001312364

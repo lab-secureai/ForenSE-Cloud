@@ -1,0 +1,9 @@
+test,trials,expected_outcome_count
+clean,1000,1000
+omission,1000,1000
+duplicate,1000,1000
+substitution,1000,1000
+tampering,1000,1000
+truncation,1000,1000
+stale epoch,1000,1000
+unexpected ID,1000,1000

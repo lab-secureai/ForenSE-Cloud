@@ -1,0 +1,2 @@
+seeds,queries_per_seed,all_correctness_pass,reduction_vs_dense_sse_mean_pct,reduction_vs_dense_sse_std_pct,reduction_vs_dense_oram_mean_pct,reduction_vs_dense_oram_std_pct,candidate_precision_mean,candidate_precision_std
+5,1000,True,22.641788740576054,0.9292433673877758,98.77419581764397,0.014842384146465732,0.970644584150856,0.002541723625545518

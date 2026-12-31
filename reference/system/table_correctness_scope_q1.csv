@@ -1,0 +1,4 @@
+scope,queries,mean_candidate_precision,min_candidate_precision,mean_candidate_recall,final_precision,final_recall,final_f1,fp_candidates,fn_candidates
+all,1000,0.9665511695981157,0.0,1.0,1.0,1.0,1.0,1053,0
+non_empty_truth,988,0.9772785117389835,0.16666666666666666,1.0,1.0,1.0,1.0,1038,0
+empty_truth,12,0.08333333333333333,0.0,1.0,1.0,1.0,1.0,15,0

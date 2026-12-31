@@ -1,0 +1,2 @@
+sampled_terms,mean_blocks_per_term,p95_blocks_per_term,max_blocks_per_term,authenticated_root_bytes_per_term,version_bytes_per_term,verification_mode
+1000,1.135,2.0,15,32,8,full-posting root reconstruction + authenticated block count

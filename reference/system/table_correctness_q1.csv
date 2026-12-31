@@ -1,0 +1,7 @@
+config,queries,candidate_precision_mean,candidate_recall_mean,final_precision_mean,final_recall_mean,final_f1_mean,total_candidate_fp,total_candidate_fn
+Dense Compressed SSE,1000,1.0,1.0,1.0,1.0,1.0,0,0
+Dense Compressed ORAM-SSE,1000,1.0,1.0,1.0,1.0,1.0,0,0
+Dense Exact ORAM-SSE raw,1000,1.0,1.0,1.0,1.0,1.0,0,0
+ForenSE-Cloud+ AVH-SSE main (local cache),1000,0.9665511695981157,1.0,1.0,1.0,1.0,1053,0
+ForenSE-Cloud+ AVH-SSE padded (local cache),1000,0.9665511695981157,1.0,1.0,1.0,1.0,1053,0
+ForenSE-Cloud+ AVH-SSE fixed-overflow-safe (local cache),1000,0.9665511695981157,1.0,1.0,1.0,1.0,1053,0

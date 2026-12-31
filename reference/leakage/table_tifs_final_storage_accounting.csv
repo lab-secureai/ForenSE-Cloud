@@ -1,0 +1,4 @@
+profile,stored_frames,frame_bytes,public_entry_bytes_per_term,public_entry_total_bytes,csp_index_bytes,csp_index_mib
+Full Metadata,57223,4096,48,2400000,236785408,225.816162109375
+MM-E,57223,4096,44,2200000,236585408,225.62542724609375
+MM-P,59502,4096,44,2200000,245920192,234.52777099609375

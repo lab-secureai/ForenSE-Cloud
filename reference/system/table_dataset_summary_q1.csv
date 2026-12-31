@@ -1,0 +1,2 @@
+dataset,dataset_source_mode,archive_sha256,num_emails_used,raw_size_mb,raw_vocab_size_before_filter,selected_vocab_size,min_df,median_df,mean_df,max_df,parse_or_empty_failures,preprocessing,random_seed,max_emails
+Enron maildir 2015-05-07,downloaded_cmu_archive,b3da1b3fe0369ec3140bb4fbce94702c33b7da810ec15d718b3fadf5cd748ca7,517401,1355.3464279174805,683413,50000,32,106.0,896.12048,230563,0,MIME Subject + non-attachment text/plain/text/html body,42,FULL

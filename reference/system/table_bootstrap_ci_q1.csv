@@ -1,0 +1,5 @@
+metric,baseline,point_estimate_pct,bootstrap_reps,ci95_low_pct,ci95_high_pct
+online index bandwidth,Dense Compressed SSE,22.819662578389476,2000,20.633502001520558,25.183211377225607
+end-to-end bandwidth,Dense Compressed SSE,-0.01649944880335319,2000,-0.020662167496143802,-0.012644131900719226
+online index bandwidth,Dense Compressed ORAM-SSE,98.77643934468345,2000,98.74109974374535,98.81239261091646
+end-to-end bandwidth,Dense Compressed ORAM-SSE,1.9581782042425,2000,1.8404272876141754,2.0949813640125425

@@ -1,0 +1,2 @@
+scenario,trials,detection_rate,authentication
+MM_local_df_metadata_tamper,1000,1.0,HMAC-SHA256 over token/version/block_count/df in investigator-local state

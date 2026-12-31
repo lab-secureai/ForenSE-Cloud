@@ -1,0 +1,9 @@
+work,query_scope,dynamic_updates,malicious_result_verification,leakage_security_focus,formal_security,trusted_hardware,forensic_audit_failure_semantics
+"TNT-QJ (Wu et al., TIFS 2024)",Arbitrary DNF/CNF Boolean query-join,Not primary,Not primary,Expressive query-join; s-term-based construction,Scheme-specific,No,No
+"Guo et al., TDSC 2024",Conjunctive,Yes,Yes,Forward privacy; backward-private extension,Yes,No,No
+"VSSE (Ji et al., TIFS 2025)",Conjunctive,Not primary,Yes,Search/access/response-length pattern hiding,Yes,No,No
+"RHS/vRHS (Deng et al., TCC 2025)",Conjunctive,Not primary,Not primary,KPRP/IP and result-pattern hiding,Non-adaptive simulation proof,No,No
+"SMSSE (Yang et al., TIFS 2025)",Keyword search,Not primary,Not primary,Size-pattern mitigation,Leakage/entropy/DP analysis,SGX,No
+"CUBE (Wang et al., TIFS 2025)",Conjunctive,Yes,Not primary,Refined leakage; forward/backward privacy,Yes,No,No
+"CD-SSE (Abdelraheem et al., 2026)",Conjunctive,Yes,Not primary,Adaptive forward/backward privacy,Adaptive real/ideal,No,No
+ForenSE-Cloud + MM-AVH,AND/OR/DIFF + evaluated nested Boolean,Static snapshot,Yes,Explicit plan/volume leakage + attack-guided public-df minimization,Correctness/integrity; no full adaptive SSE proof,No,Yes

@@ -1,0 +1,2 @@
+scenario,trials,detection_rate,authentication
+membership_filter_tamper_detection,1000,1.0,HMAC-SHA256 over metadata + complete Bloom snapshot

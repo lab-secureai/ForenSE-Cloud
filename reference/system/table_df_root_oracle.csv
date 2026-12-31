@@ -1,0 +1,2 @@
+current_true_df_root_accept_rate,current_wrong_df_root_reject_rate,current_wrong_df_trials,candidate_distinct_df_values,mm_public_root_depends_on_df,interpretation
+1.0,1.0,5000,4965,False,Current AVH root can act as an equality oracle for guessed df because df is in every leaf; MM-AVH removes df from the public root computation.
